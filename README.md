@@ -26,7 +26,7 @@ TALYS runs are NOT in this package yet — they are the next step
 
 | Folder | Contents |
 |---|---|
-| `01_ntof_tables/` | The n_TOF resonance tables digitised from the parent paper (Tables 7 and 8), plus the paper PDF and its text |
+| `01_ntof_tables/` | The n_TOF resonance tables digitised from the parent paper (Tables 7 and 8), plus its extracted text (paper.txt) |
 | `02_evaluated_libraries/` | Resonance lists (MF2/MT151) for 50Cr and 53Cr from 6 evaluated libraries |
 | `03_exfor/` | EXFOR fast-region (>100 keV) experimental data for 50Cr and 53Cr, plus the inventory table |
 | `04_ripl3/` | RIPL-3 reference average resonance parameters (D0, S0, S1, <Γγ>) for 50Cr, 53Cr and neighbours |
@@ -39,8 +39,7 @@ TALYS runs are NOT in this package yet — they are the next step
 
 - `table7_50Cr_resonances.csv` — 33 resonances of 50Cr (1–100 keV)
 - `table8_53Cr_resonances.csv` — 51 resonances of 53Cr (1–100 keV)
-- `perez-maroto-2026.pdf` — the parent paper (open access)
-- `paper.txt` — plain-text extraction of the paper
+- `paper.txt` — plain-text extraction of the parent paper (the PDF itself is open access at doi:10.1140/epja/s10050-025-01767-3 and is not stored in this repo)
 
 **CSV columns:** E_keV, E_unc_keV, J, l, Gamma_g_eV, Gamma_g_unc_eV,
 Gamma_g_status, Gamma_n_eV, Gamma_n_unc_eV, Gamma_n_status, Corr_pct,
