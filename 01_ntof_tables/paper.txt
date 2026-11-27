@@ -1,0 +1,1345 @@
+Eur. Phys. J. A        (2026) 62:5
+https://doi.org/10.1140/epja/s10050-025-01767-3
+
+ Regular Article - Experimental Physics
+
+
+
+New measurement of 50 Cr and 53 Cr (n,γ ) cross sections at n_TOF:
+a call for chromium nuclear data revision
+
+
+P. Pérez-Maroto1,2 , C. Guerrero2,1,a , A. Casanovas3 , B. Fernández1,2 , E. Mendoza4 , V. Alcayne4 ,
+J. Lerendegui-Marco5 , C. Domingo-Pardo5 , J. M. Quesada1, R. Capote6 , O. Aberle7 , S. Altieri8,9 , S. Amaducci10 ,
+J. Andrzejewski11 , V. Babiano-Suarez5 , M. Bacak7 , J. Balibrea-Correa5 , C. Beltrami8 , S. Bennett12 ,
+A. P. Bernardes7 , E. Berthoumieux13 , R. Beyer14 , M. Boromiza15 , D. Bosnar16 , M. Caamaño17 , F. Calviño3 ,
+M. Calviani7 , D. Cano-Ott4 , D. M. Castelluccio18,19 , F. Cerutti7 , G. Cescutti20,21 , S. Chasapoglou22 , E. Chiaveri7,12 ,
+P. Colombetti23,24 , N. Colonna25 , P. Console Camprini19,18 , G. Cortés3 , M. A. Cortés-Giraldo1, L. Cosentino10 ,
+S. Cristallo26,27 , S. F. Dellmann28 , M. Diakaki22 , M. Di Castro7 , M. Dietz29 , S. Di Maria30 , R. Dressler31 ,
+E. Dupont13 , I. Durán17 , Z. Eleme32 , S. Fargier7 , B. Fernández-Domínguez17 , P. Finocchiaro10 , S. Fiore18,33 ,
+V. Furman34 , F. García-Infantes7,35 , A. Gawlik-Ramie˛ga11 , G. Gervino23,24 , S. Gilardoni7 , E. González-Romero4 ,
+F. Gunsing13 , C. Gustavino33 , J. Heyse36 , W. Hillman12 , D. G. Jenkins37 , E. Jericha38 , A. Junghans14 , Y. Kadi7 ,
+K. Kaperoni22 , G. Kaur13 , A. Kimura39 , I. Knapová40 , M. Kokkoris22 , Y. Kopatch34 , M. Krtička40 , N. Kyritsis22 ,
+I. Ladarescu5 , C. Lederer-Woods41 , G. Lerner7 , A. Manna19,42 , T. Martínez4 , A. Masi7 , C. Massimi19,42 ,
+P. Mastinu43 , M. Mastromarco25,44 , E. A. Maugeri31 , A. Mazzone25,45 , A. Mengoni18,19 , V. Michalopoulou22 ,
+P. M. Milazzo20 , R. Mucciola26,46 , F. Murtas47 , E. Musacchio González43 , A. Musumarra48,49 , A. Negret15 ,
+N. Patronis7,32 , J. A. Pavón1,7 , M. G. Pellegriti48 , A. Pérez de Rada Fiol4 , J. Perkowski11 , C. Petrone15 ,
+E. Pirovano29 , J. Plaza del Olmo4 , S. Pomp50 , I. Porras35 , J. Praena35 , R. Reifarth28 , D. Rochman31 , Y. Romanets30 ,
+C. Rubbia7 , A. Sánchez-Caballero4 , M. Sabaté-Gilarte7 , P. Schillebeeckx36 , D. Schumann31 , A. Sekhar12 ,
+A. G. Smith12 , N. V. Sosnin41 , M. E. Stamati32,7 , A. Sturniolo23 , G. Tagliente25 , A. Tarifeño-Saldivia3 , D. Tarrío50 ,
+P. Torres-Sánchez35 , S. Urlass7,14 , E. Vagena32 , S. Valenta40 , V. Variale25 , P. Vaz30 , G. Vecchio10 , D. Vescovi28 ,
+V. Vlachoudis7 , R. Vlastou22 , A. Wallner14 , P. J. Woods41 , T. Wright12 , R. Zarrella19,42 , P. Žugec16
+ 1 Universidad de Sevilla, Seville, Spain
+ 2 Centro Nacional de Aceleradores (CNA), Seville, Spain
+ 3 Universitat Politècnica de Catalunya, Barcelona, Spain
+ 4 Centro de Investigaciones Energéticas Medioambientales y Tecnológicas (CIEMAT), Madrid, Spain
+ 5 Instituto de Física Corpuscular, CSIC-Universidad de Valencia, Paterna, Spain
+ 6 NAPC-Nuclear Data Section, International Atomic Energy Agency, Vienna, Austria
+ 7 European Organization for Nuclear Research (CERN), Geneva, Switzerland
+ 8 Istituto Nazionale di Fisica Nucleare, Sezione di Pavia, Pavia, Italy
+ 9 Department of Physics, University of Pavia, Pavia, Italy
+10 INFN Laboratori Nazionali del Sud, Catania, Italy
+11 University of Lodz, Łódź, Poland
+12 University of Manchester, Manchester, UK
+13 CEA Irfu, Université Paris-Saclay, 91191 Gif-sur-Yvette, France
+14 Helmholtz-Zentrum Dresden-Rossendorf, Dresden, Germany
+15 Horia Hulubei National Institute of Physics and Nuclear Engineering, Mğurele, Romania
+16 Department of Physics, Faculty of Science, University of Zagreb, Zagreb, Croatia
+17 University of Santiago de Compostela, Santiago, Spain
+18 Agenzia nazionale per le nuove tecnologie, l’energia e lo sviluppo economico sostenibile (ENEA), Rome, Italy
+19 Istituto Nazionale di Fisica Nucleare, Sezione di Bologna, Bologna, Italy
+20 Istituto Nazionale di Fisica Nucleare, Sezione di Trieste, Trieste, Italy
+21 Department of Physics, University of Trieste, Trieste, Italy
+22 National Technical University of Athens, Athens, Greece
+23 Istituto Nazionale di Fisica Nucleare, Sezione di Torino, Turin, Italy
+24 Department of Physics, University of Torino, Turin, Italy
+25 Istituto Nazionale di Fisica Nucleare, Sezione di Bari, Bari, Italy
+26 Istituto Nazionale di Fisica Nucleare, Sezione di Perugia, Perugia, Italy
+
+
+
+
+                                            0123456789().: V,-vol                                                  123
+  5   Page 2 of 19                                                                                 Eur. Phys. J. A      (2026) 62:5
+
+27 Istituto Nazionale di Astrofisica-Osservatorio Astronomico d’Abruzzo, L’Aquila, Italy
+28 Goethe University Frankfurt, Frankfurt, Germany
+29 Physikalisch-Technische Bundesanstalt (PTB), Bundesallee 100, 38116 Braunschweig, Germany
+30 Instituto Superior Técnico, Lisbon, Portugal
+31 Paul Scherrer Institut (PSI), Villigen, Switzerland
+32 University of Ioannina, Ioannina, Greece
+33 Istituto Nazionale di Fisica Nucleare, Sezione di Roma, Rome, Italy
+34 Affiliated with an institute covered by a cooperation agreement with CERN, Geneva, Switzerland
+35 University of Granada, Granada, Spain
+36 European Commission, Joint Research Centre (JRC), Geel, Belgium
+37 University of York, York, UK
+38 TU Wien, Atominstitut, Stadionallee 2, 1020 Wien, Austria
+39 Japan Atomic Energy Agency (JAEA), Tokai-Mura, Japan
+40 Charles University, Prague, Czechia
+41 School of Physics and Astronomy, University of Edinburgh, Edinburgh, UK
+42 Dipartimento di Fisica e Astronomia, Università di Bologna, Bologna, Italy
+43 INFN Laboratori Nazionali di Legnaro, Legnaro, Italy
+44 Dipartimento Interateneo di Fisica, Università degli Studi di Bari, Bari, Italy
+45 Consiglio Nazionale delle Ricerche, Bari, Italy
+46 Dipartimento di Fisica e Geologia, Università di Perugia, Perugia, Italy
+47 INFN Laboratori Nazionali di Frascati, Perugia, Italy
+48 Istituto Nazionale di Fisica Nucleare, Sezione di Catania, Catania, Italy
+49 Department of Physics and Astronomy, University of Catania, Catania, Italy
+50 Department of Physics and Astronomy, Uppsala University, Box 516, 75120 Uppsala, Sweden
+
+
+
+
+Received: 29 July 2025 / Accepted: 8 December 2025
+© The Author(s) 2026
+
+Communicated by Navin Alahari
+
+
+
+Abstract 50 Cr and 53 Cr are very relevant in criticality                      the increase in both cross sections proposed in the recent
+safety benchmarks related to nuclear reactors. The discrepan-                  INDEN evaluation.
+cies of up to 30% between the neutron capture cross section
+evaluations have an important effect on the ke f f and k∞ in
+criticality benchmarks particularly sensitive to chromium. In
+                                                                               1 Introduction
+this work, the 50,53 Cr(n,γ ) cross sections are to be deter-
+mined between 1 and 100 keV with an 8–10% accuracy fol-
+                                                                               In a context of increasing energy demand worldwide, nuclear
+lowing the requirements of the NEA High Priority Request
+                                                                               energy has been recently recognized by the European Com-
+List (HPRL) to solve the current discrepancies. We have
+                                                                               mission crucial to reduce greenhouse gases emissions [1].
+measured these reactions by the time-of-flight technique at
+                                                                               This framework requires nuclear energy to progress in terms
+the EAR1 experimental area of the n_TOF facility, using
+                                                                               of efficiency and safety performance, which needs to be
+an array of four C6 D6 detectors with very low neutron sen-
+                                                                               addressed through a large effort on criticality safety research
+sitivity. The highly-enriched samples used are significantly
+                                                                               programs [2].
+thinner than in previous measurements, thus minimizing the
+                                                                                   In nuclear reactors, chromium is an important compo-
+multiple-scattering effects. We have produced, and analysed
+                                                                               nent (11–26% abundance) of the stainless steel used as a
+with the R-matrix analysis code SAMMY, capture yields fea-
+                                                                               structural material, and thus its neutron-interaction cross sec-
+turing 33 resonances of 50 Cr and 51 of 53 Cr with an accu-
+                                                                               tion plays an important role in the associated neutronic cal-
+racy between 5% and 9%, hence fulfilling the requirements
+                                                                               culations. In particular, Trkov [3] reported significant dis-
+made by the NEA. The differential and integral cross sections
+                                                                               crepancies between calculations and integral measurements
+have been compared to previous data and evaluations. The
+                                                                               when performing ke f f and k∞ criticality benchmarks sen-
+new measured 50,53 Cr(n,γ ) cross sections provide a valuable
+                                                                               sitive to chromium like HEU-COMP-INTER-005/4=KBR-
+input for upcoming evaluations, which are deemed neces-
+                                                                               15/Cr or PU-MET-INTER-002. These are due to discrep-
+sary given that the results presented herein do not support
+                                                                               ancies of about 30% between the chromium cross sections
+Deceased: F. Murtas.                                                           libraries/evaluations found at the time. These findings led
+                                                                               to a new entry in the Nuclear Energy Agency (NEA) High
+a e-mail: cguerrero4@us.es (corresponding author)                              Priority Request List (HPRL) [4] calling for a new neutron
+
+
+123
+Eur. Phys. J. A      (2026) 62:5                                                                      Page 3 of 19   5
+
+
+capture cross section measurement of 50 Cr and 53 Cr between        2 Measurement at n_TOF
+1 and 100 keV with an accuracy of 8–10% [5].
+    The need of new measurements is related to the lim-             2.1 The n_TOF facility at CERN
+ited accuracy and experimental issues of the previous ones.
+Chromium is a relatively light isotope, and it is character-        The neutrons at n_TOF are produced via spallation when
+ized by its large scattering-to-capture cross section ratio,        20 GeV/c2 proton pulses from the Proton-Synchrotron (PS)
+especially at neutron energies E n between 1 and 10 keV,            accelerator of CERN impinge on a cylindrical ∼1 ton lead
+where several resonances with a large scattering cross sec-         target [25], producing around 300 neutrons per proton. These
+tion are found. They are sometimes referred to as a s-wave          pulses have a nominal intensity of 8 × 1012 (Dedicated) and
+resonance cluster. Therefore, the neutron capture and trans-        3 × 1012 (Parasitic) protons per pulse, with an average repe-
+mission measurements of 50,53 Cr made with relatively thick         tition rate of 0.8 Hz and a temporal width (RMS) of 7 ns. The
+samples in the last decades of the XX century [6–9] suf-            produced neutrons are then partially moderated, allowing for
+fered from high sensitivity to scattered neutrons and strong        an energy distribution ranging from meV to GeV. Afterwards,
+multiple-scattering effects. More recently, in 2011 a neutron       they travel towards three experimental areas: EAR1 [26] with
+capture and transmission measurement of natural and 53 Cr           a horizontal 185 m flight path, EAR2 [27] with a 19 m verti-
+was performed by Guber et al. [10] at ORNL ORELA using              cal flight path and NEAR [28], located at only 3 m from the
+low neutron sensitivity detectors, but the multiple-scattering      spallation target.
+was still an issue, as discussed later by Nobre et al. [11]. Con-       The goal of the experiment was to measure the chromium
+sidering the capture and transmission data from Ref. [10]           neutron capture cross sections with high precision in the res-
+together with another (unpublished) ORELA transmission              onance region, between 1 and 100 keV, which requires a very
+data from Harvey et al., Leal et al. [12] produced a cross          good neutron energy resolution that is provided only at the
+section evaluation that has been adopted in JEFF-3.3 [13],          EAR1 measuring station due to its long flight path. Overall,
+ENDF/B-VIII.0 [14], JENDL-5 [15] and BROND-3.1 [16];                the experiment presented herein received ∼ 7.5×105 pulses
+while CENDL-3.2 [17] is based on the data published before          during 6 weeks, accumulating a total of ∼ 4 × 1018 protons
+2011. Only a few years ago the new INDEN evaluation [18]            on target.
+has been released (and adopted in ENDF/B-VIII.1 [19] and
+JEFF-4.0 [20]), proposing a significant increase of the cap-        2.2 Chromium and ancillary samples
+ture cross section of both 50 Cr and 53 Cr based on a re-analysis
+by Nobre et al. [11] of the data from Stieglitz et al. [6] and      More than 80% of natural chromium is composed by 52 Cr,
+Guber et al. [10] in which issues with the sample thickness         hence this measurement required enriched samples to min-
+are identified and addressed through detailed MCNP based            imize backgrounds from all reactions occurring on isotopes
+multiple-scattering corrections. This new evaluation provide        others than those of interest: 50 Cr and 53 Cr. Highly enriched
+a better performance on aforementioned criticality bench-           chromium oxide Cr2 O3 was purchased from Trace Science
+marks. Overall, the discrepancies in the chromium cross sec-        International, with the isotopic compositions given in Table 1.
+tions in the evaluations have a large impact of about 1000 pcm      A small amount of Cu and Mo was detected in the 50 Cr
+(or 1%) in the mentioned criticality calculations.                  and 53 Cr samples respectively, but these elements did not
+    In this context, and in response to the NEA HPRL request,       affect the measurement because only their strongest reso-
+two measurements have been designed and performed: a                nances were visible on the time-of-flight spectra and they are
+time-of-flight measurement at n_TOF-EAR1 carried out dur-           below the energy range of interest. Their contribution in the
+ing summer 2022, and a 50 Cr neutron activation measurement         energy range of interest was negligible.
+at the HiSPANoS facility of CNA [21,22] performed in win-               As neutron multiple-scattering effects are believed to be
+ter 2023, in which the Maxwellian Averaged Cross Section at         the main issues in previous experiments, the samples for this
+kT = 30 keV (MACS30 ) of 50 Cr has been determined exper-           measurement were designed to be much thinner that those in
+imentally for the first time [23]. In this work we describe         all previous cases, thus minimizing these effects. Two sam-
+and discuss the n_TOF measurement, of which preliminary             ples were made for each isotope: a very thin one to measure
+results were presented in the WONDER 2023 Workshop (see             between 1 and 10 keV, and a thicker one, but still thinner than
+Ref. [24]). The experimental set-up is described in Sect. 2,        those used in previous experiments, to cover the range from
+the extraction of the capture yield is detailed in Sect. 3, and     10 to 100 keV with enough statistics. The physical character-
+the R-matrix resonance analysis and the results obtained are        istics of each sample are summarized in Table 2, where the
+described in Sect. 4. Last, the conclusions of this work are
+summarized in Sect. 5.
+
+
+
+
+                                                                                                                         123
+  5    Page 4 of 19                                                                             Eur. Phys. J. A       (2026) 62:5
+
+
+Table 1 Isotopic composition of the enriched chromium oxide used for        Table 3 Summary of the number of protons registered by each sample
+the measurement                                                             during the experimental campaign
+Sample                              Enrichment (%)                          Sample                                              Protons (1017 )
+                  50 Cr           52 Cr         53 Cr              54 Cr
+                                                                            50 Cr-thin                                          5.5
+50 Cr O           94.6(4)         4.92          0.4                0.08     50 Cr-thick
+     2 3                                                                                                                        13.7
+53 Cr O           0.03            2.19          97.7(2)            0.08     53 Cr-thin
+     2 3                                                                                                                        6.5
+                                                                            53 Cr-thick                                         6.9
+Table 2 Physical properties of the four chromium samples (see text for      Dummy                                               3.0
+more details)                                                               Dummy (thick)                                       1.2
+Sample         Mass (mg)       Thickness (mm)         n at (10−3 at/barn)   Empty                                               1.5
+                                                                            197 Au                                              1.1
+50 Cr-thin     247(1)          0.62(3)                0.640(3)              nat C                                               1.4
+50 Cr-thick    723(3)          1.81(9)                1.873(7)
+53 Cr-thin
+                                                                            Total                                               40.8
+               479(1)          1.61(5)                1.194(2)
+53 Cr-thick    2362(5)         6.84(24)               5.885(12)
+
+                                                                             • a natural carbon sample as a proxy to study the back-
+mass reported corresponds to the total amount of chromium                      ground produced by neutron-scattering in the chromium
+oxide, from which the atomic thickness n at equivalent to the                  sample itself.
+chromium atoms is calculated assuming the isotopic compo-                    • two gold samples (20 and 80 mm diameter with 100 µm
+sition and uncertainty provided by the supplier of the mate-                   thickness) for neutron energy calibration and normaliza-
+rial.                                                                          tion through the Saturated Resonance Method [29].
+    The powder was pressed into a pellet inside a 20 mm diam-                • an empty aluminium ring with Mylar to determine the
+eter, 0.5 mm thick and 4.5 mm tall (or 11.5 mm for the 53 Cr-                  overall background common to all measurements, inde-
+thick sample) PEEK capsule with the top closed by a thin                       pendently of the sample employed.
+Mylar layer. This design minimizes neutron capture in the
+capsule, allows for a regular visual inspection of the pressed
+pellet to verify its integrity (as it needed to be moved in and             2.3 Experimental set-up
+out of the beam several times during the irradiation), and
+avoids losing material if the pellet would break. A series of               The neutron capture detection set-up consisted of an array
+X-ray Computed Tomographies (CT) were performed by the                      of four C6 D6 detectors [30] with a cylindrical active volume
+MME Group at CERN to each chromium sample to measure                        of 1 L, encapsulated in a carbon fibre housing. This design
+their physical thickness (expressed in mm in Table 2) and                   by Plag et al. [31] reduces the neutron sensitivity to ∼ 10−5 ,
+identify any significant inhomogeneity. The CT of the 50 Cr-                which is needed to reduce as much as possible the back-
+thick sample is shown in Fig. 1 as an example, where local                  ground related to the large neutron scattering cross section in
+variations of the thickness and a slightly concave meniscus at              chromium. They also feature a very small gamma-ray detec-
+its edges can be observed. This is reflected in the uncertain-              tion efficiency, an attribute needed to apply the Pulse Height
+ties in the physical thickness in Table 2. Monte Carlo simula-              Weighting Technique (PHWT) [32] to asses the efficiency
+tions have shown that these aspects did not affect significantly            for detecting capture cascades (see Sect. 3.3). The detectors
+the extraction of the capture cross section [24]. The samples               were placed at 8 cm from the sample position, at a 125◦ back-
+were placed in the centre of a 50 mm diameter aluminium                     ward angle with respect to the neutron beam, as shown in
+ring, glued on a Mylar foil, which is the conventional sam-                 Fig. 2, to reduce the background produced by in-beam pho-
+ple holder for neutron capture experiments at n_TOF EAR1.                   tons undergoing Compton scattering in the sample, and to
+The 53 Cr-thick sample mounted in the measuring position is                 minimize possible anisotropies in the gamma-ray emission
+shown in Fig. 2.                                                            for resonances with orbital angular momentum  > 0.
+    In addition to the chromium samples, a series of ancillary                 As it is customary at n_TOF, the intensity of the pro-
+measurements were performed with the following samples                      ton pulses was monitored with a Beam Current Transformer
+(see Table 3):                                                              (BCT), and the number of neutrons using the Silicon Moni-
+                                                                            tor (SiMon) [33], which is based on the standard 6 Li(n,α)3 H
+                                                                            reaction. The ratio between the SiMon counting rate and
+ • the two versions (4.5 and 11.5 mm tall) of the PEEK cap-                 the BCT value remained constant during the whole cam-
+   sule without powder inside to measure the background                     paign within 2.5%, which is then considered as the system-
+   from neutron capture and scattering in the capsule.
+
+
+123
+Eur. Phys. J. A         (2026) 62:5                                                                                Page 5 of 19   5
+
+Fig. 1 X-ray Computed
+Tomography (CT) profile of the
+50 Cr-thick sample, showing a
+
+meniscus and some variation in
+the thickness. The dashed line
+indicates the average thickness
+
+
+
+
+                                                                             the following expression:
+
+                                                                                          Cw (E n ) − Bw (E n )
+                                                                             Y (E n ) =                          FP H W T ,              (1)
+                                                                                          E c · (E n ) · FB I F
+
+                                                                             where Cw and Bw are the total and background weighted
+                                                                             counting rates (neglecting dead-time corrections because of
+                                                                             the low counting rates), E c the capture cascade energy (see
+                                                                             Sect. 3.3),  the neutron flux at EAR1, FB I F the fraction of
+                                                                             the neutron flux seen by the sample, and FP H W T a correction
+                                                                             factor associated with the PHWT. The analysis to obtain all
+                                                                             these quantities is detailed in the following sections.
+
+                                                                             3.1 Detector and time-of-flight calibration
+
+Fig. 2 Capture set-up for the chromium experimental campaign at              The detectors were calibrated once per week both in γ -ray
+n_TOF EAR1, with the C6 D6 detectors placed at 8 cm distance at a            deposited energy and resolution using radioactive sources
+125◦ backward angle with respect to the beam. Inset: the samples, like
+                                                                             of 137 Cs, 88 Y and 241 Am-9 Be which emit γ -rays of 0.662,
+the 53 Cr-thick one of the picture, are glued into a Mylar foil held by an
+aluminium ring                                                               0.898 and 1.836, and 4.438 MeV, respectively. The end
+                                                                             point of 197 Au capture cascade at 6.512 MeV was also
+                                                                             included in order to extend the deposited energy range. These
+atic uncertainty in the normalization between different runs                 measurements were complemented with GEANT4 simula-
+and samples. This allows to normalize the measured count-                    tions [39,40] of the C6 D6 detectors response, in which a
+ing rates as counts per nominal pulse, i.e., 8 × 1012 protons,               realistic model of the experimental area and the whole cap-
+as given by the BCT.                                                         ture set-up was implemented. A small gain shift (∼ 2%
+    The signals from all detectors and monitors were regis-                  over the full campaign) was observed, especially on one of
+tered with the n_TOF DAQ [34,35], based on SPDevices                         the detectors, and thus the experiment was divided into six
+ADQ14DC flash ADC digitizers, each unit featuring 4 chan-                    periods, each with its own energy calibration.
+nels with 14-bit resolution and 1 GHz sample rate. The digi-                     A detection threshold of 150 keV in deposited energy was
+tized signals were stored temporally in local computers, and                 applied to reject the low amplitude signals with a strong con-
+then sent to the CERN Tape Archive [36]. They were pro-                      tribution from noise, low energy background and the after-
+cessed by a Pulse Shape Analysis (PSA) routine specifically                  pulses from the PMT [41] that were not identified as such by
+developed for n_TOF data, with enough versatility to adapt                   the PSA. The relation between the rise time and the FHWM
+to the particularities of each type of detector [37]. As a result,           of the signals, which is different for real signals and after-
+all the information about each signal like amplitude or time                 pulses, was also used as a discrimination tool.
+is stored in ROOT [38] files for further processing.                             The kinetic energy of the neutrons is determined from the
+                                                                             time it takes them to travel from the spallation target to the
+                                                                             sample by means of the following non-relativistic relation:
+3 Determination of the capture yield
+                                                                                    1        mn · L 2
+                                                                             En =                          ,                           (2)
+The quantity aimed to be determined from the time-of-flight                         2 t − tγ + L/c + to f f 2
+measurement is the capture yield, defined as the number of
+captures per incident neutron as a function of the neutron                   where m n is the mass of the neutron, L is the flight path
+energy. Experimentally, the capture yield is extracted from                  length, t the time stamp of the signal, tγ the time at which the
+
+
+                                                                                                                                      123
+  5    Page 6 of 19                                                                           Eur. Phys. J. A     (2026) 62:5
+
+
+relativistic particles from the beam are observed (known as            with n at the atomic thickness of each sample, and σel,Cr /σel,C 
+γ -flash), c is the speed of light and to f f is an offset parameter   the average ratio between Cr and C elastic cross sections in
+related to the Resolution Function (RF) of the facility [42,43].       the range between 100 eV and 100 keV. In reality, Fn depends
+Because of the random moderation length of the neutrons                on the neutron energy and its accurate calculation requires
+inside the spallation target and the borated water moderator,          involved Monte Carlo simulations, as discussed by Žugec
+the relation between the time-of-flight (or flight path) and the       et al. [45]. However, as shown in Fig. 4, the approximation
+neutron energy is not unequivocal. This complex relationship           applied herein is sufficient for determining resonance param-
+is described by the RF, and one of its effects is to displace          eters, since the neutron scattering background is sizeable only
+the energy position of the resonances. One way of taking this          in the resonance valleys. The dip in the spectra near 6 keV
+into account is to include the term to f f into Eq. (2).               is due to the neutron captures in the aluminium windows of
+     The neutron energy was calibrated using the capture yield         the beam line. This is removed from the final capture yield
+of 197 Au, whose resonance energies are well known below               so that it does not interfere with the resonance analysis.
+2 keV. The yield was analysed with the R-matrix Bayesian                  To minimize the fluctuations due to the limited statistics
+code SAMMY [44] (see Sect. 4), including a numerical                   on the background measurements, the energy dependence of
+version of the n_TOF RF obtained from simulations. The                 the background spectra was parametrized using the following
+nominal resonance energies found in JEFF-3.3 were repre-               form:
+sented against the reconstructed values from the time-of-
+flight, as shown in Fig. 3. Then, a simultaneous fit of L                               
+                                                                                        n                   
+and to f f was performed, obtaining L = 183.94(4) m and                B(E n ) = a0 +         bi 1 − e−ci E n e−di E n ,              (4)
+                                                                                        i=1
+to f f = −17.57(4) ns, which allowed to reproduce the energy
+of the 197 Au resonances within 0.1%.
+                                                                       where a0 , bi , ci and di are free parameters, n = 3 for the
+                                                                       sample-independent and n = 2 for the sample-related back-
+3.2 Background determination                                           ground. The total counting rates of each of the four chromium
+                                                                       samples are displayed in Fig. 4 together with the estimated
+As mentioned in Sect. 2.2, a series of measurements with               backgrounds. The total background is very close to the counts
+auxiliary samples were performed in order to estimate the              in the valleys between resonances. The sample-related com-
+background. The different sources of background can be clas-           ponent (green line) is then small, except for the 53 Cr-thick
+sified depending on whether their origin is sample-related or          sample. In this case, the background is still significant at the
+sample-independent.                                                    tail of the strong s-wave resonances below 10 keV, but the
+    The sample-independent background can be estimated                 cross section in this region is determined from the 53 Cr-thin
+by measuring a replica of the samples with the chromium                sample.
+removed. For that matter, an empty PEEK capsule (4.5 and                  The total background depicted in Fig. 4 is thus considered
+11.5 mm tall) was measured, and also an empty aluminium                a good estimation and hence was subtracted. The remaining
+ring as dummy for measurements of gold and carbon (see                 smooth background component is included in the resonance
+below).                                                                analysis with SAMMY [44] (see Sect. 4).
+    The sample-related background is mainly due to neutrons
+scattered by the sample and then captured in its surrounding           3.3 Total energy detection technique
+material, with a consequent γ -ray detected. Additional back-
+ground could come from the scattering of in-beam γ -rays.              In order to eliminate the dependency of detection efficiency to
+However, it is restricted only to high Z samples and in our            different decay patterns from different resonances, the Total
+case it can be neglected. The sample-related background has            Energy Detection (TED) technique [32,46] is used in this
+been estimated by measuring a nat C sample, which acts as              work. This treatment requires that the efficiency of the γ -
+a pure neutron scatterer because its very low capture cross            ray detection system εγ is i) low enough so that at most one
+section. Its low Z also allows neglecting the scattering of in-        photon of the capture cascade is detected, and ii) propor-
+beam γ -rays. The resulting spectrum from measuring carbon             tional to the energy of the γ -ray, εγ = k · E γ . When these
+has to be scaled by a factor Fn to take into account the differ-       conditions are fulfilled, then the efficiency of detecting a cas-
+ent physical characteristics of each sample and the scattering         cade is εc ≈      j εγ j = k · E c , proportional to the energy
+cross section that differs from chromium. This factor has              of the cascade E c . Since E c = Sn + A+1   A
+                                                                                                                       E n , with Sn the
+been calculated as:                                                    neutron separation energy, A the atomic mass number of the
+                                                                       target nucleus and E n the energy of the captured neutron,
+       n at,Cr  σel,Cr                                               εc becomes independent of the de-excitation path of each
+Fn =                      ,                                     (3)
+       n at,C σel,C                                                    cascade.
+
+
+123
+Eur. Phys. J. A                                 (2026) 62:5                                                                                                             Page 7 of 19       5
+
+
+
+
+Fig. 3 Top: Fit of the L and to f f parameters of the time-of-flight to neutron energy calibration. The points correspond to resonances of 197 Au.
+Bottom: Illustration of the good agreement (within 0.1%) of the 197 Au resonance energies between this work and the reference JEFF-3.3 cross
+section
+
+                                                                            50                                                                                  50
+                                                                             Cr-thin                                                                             Cr-thick
+                                                                            Sample-independent                                                                  Sample-independent
+                  Counts/bin/8 1012 protons
+
+
+
+
+                                                                                                        Counts/bin/8 1012 protons
+                                                                            Sample-related                                                                      Sample-related
+                                          10 2                              Total background                                       10 2                         Total background
+
+
+
+
+                                          10 3                                                                                     10 3
+
+
+
+
+                                          10 4 3                                                                                   10 4 3
+                                             10                       104                        105                                  10                  104                        105
+                                                              Neutron energy (eV)                                                                 Neutron energy (eV)
+                                                                            53                                                                                  53
+                                                                             Cr-thin                                                                             Cr-thick
+                                              10 1                          Sample-independent
+                                                                                                                                    10 1                        Sample-independent
+                                                                                                       Counts/bin/8 1012 protons
+                  Counts/bin/8 1012 protons
+
+
+
+
+                                                                            Sample-related                                                                      Sample-related
+                                                                            Total background                                                                    Total background
+
+                                                   2                                                                                     2
+                                              10                                                                                    10
+
+
+
+                                              10 3                                                                                  10 3
+
+
+
+                                                   103                104                        105                                     103              104                        105
+                                                              Neutron energy (eV)                                                                 Neutron energy (eV)
+
+Fig. 4 Measured spectra with the background considered for the 50 Cr (top) and 53 Cr (bottom). The individual background lines correspond to fits
+using Eq. (4)
+
+
+   The C6 D6 detectors described herein do not fulfil the sec-                                                           10 MeV have been simulated, scoring the energy deposition
+ond condition. However, this can be bypassed by using the                                                                of each event E dep .
+Pulse Height Weighting Technique (PHWT) [32,47]. This                                                                       Additionally, a correction factor FP H W T has been esti-
+technique is based on the weighting of each detected signal                                                              mated to account for the overall effect due to:
+E dep by an energy dependent Weighting Function (WF) in
+such a way that the equivalent weighted efficiency is propor-                                                                       • the fraction of non-detected γ -rays because of the detec-
+tional to E γ . In that case, the proportionality factor is taken                                                                     tion threshold of E dep = 150 keV;
+as k = 1 MeV−1 for convenience. The WF was obtained for                                                                             • the (small) possibility to detect more than one γ -ray
+each sample by simulating the response of the detectors to                                                                            per cascade in a given detector (multiple-counting), even
+mono-energetic γ -rays, using a realistic GEANT4 model of                                                                             when the detection efficiency is small (e.g. 3% for the
+the experimental area and the capture set-up [48]. A total of                                                                         662 keV γ -ray emission from 137 Cs);
+106 events of 56 mono-energetic γ -rays between 50 keV and                                                                          • the possible emission of electrons from internal conver-
+                                                                                                                                      sion instead of γ -rays.
+
+
+                                                                                                                                                                                               123
+  5      Page 8 of 19                                                                           Eur. Phys. J. A      (2026) 62:5
+
+
+Table 4 Correction factors FP H W T for each individual sample and          determined by the primary transitions from each resonance.
+detector                                                                    Significant fluctuations can be actually seen in the experi-
+                                    FP H W T                                mental deposited energy E dep spectra, due to primary tran-
+Sample             C6 D6 #1         C6 D6 #2    C6 D6 #3        C6 D6 #4    sitions. This is shown in the top panel of Fig. 5 that com-
+197 Au
+                                                                            pares the measured spectra from three strong s-wave reso-
+                   0.971            0.958       0.963           0.972
+                                                                            nances from the 53 Cr-thick sample. Bottom panel of Fig. 5
+50 Cr-thin         0.981            0.978       0.980           0.979
+                                                                            then provides the simulated spectra corresponding to differ-
+50 Cr-thick        0.971            0.998       0.972           0.964       ent NuDEX subrealizations (within one realization), show-
+53 Cr-thin         0.973            0.969       0.985           0.980       ing expected differences in spectra at least comparable to
+53 Cr-thick        0.985            0.995       0.994           1.007       those from experiment. Accordingly, the correction factor
+The systematic uncertainty of the individual values is 1.7% (see text for   FP H W T can change for each resonance, as shown by Men-
+details)                                                                    doza et al. [52]. The conclusion from that study is that, keep-
+                                                                            ing the detection threshold as low as 150 keV, even in the case
+                                                                            of chromium in which the capture cascades change signifi-
+These effects have been considered simultaneously [46], esti-               cantly, the effect in FP H W T is as small as 0.7% for 50 Cr and
+mating FP H W T by simulating the response of the detectors                 0.9% for 53 Cr. Consequently, we considered an additional
+not to individual γ -rays but to capture cascades emitted from              and conservative 1% uncertainty affecting FP H W T .
+each sample. This requires a set of realistic capture cascades,
+which have been obtained with the cascade generator soft-                   3.4 Normalization through the saturated resonance method
+ware NuDEX [49]. NuDEX takes the level scheme, Photon
+Strength Functions and the branching ratios below a certain                 The Beam Interception Factor (BIF) is defined as the frac-
+excitation energy from ENSDF [50] and RIPL-3 [51]. At                       tion of neutrons in the beam seen by the sample, which is
+higher energies, where the levels and branching ratios are                  introduced in the calculation of the capture yield as a nor-
+not known, they are randomly generated according to statis-                 malization factor FB I F . This factor is obtained through the
+tical models of the nuclear level density. Each set of levels               so-called Saturated Resonance Method (SRM) [29] using the
+and branching ratios between all of them but the initial state is           4.9 eV resonance of 197 Au measured with a thick target and
+called a realization. In practice, the de-excitation path starts            thus featuring a saturation of the yield, demonstrated as a
+at a specific resonance, and the branching of individual res-               flat resonance top, as all neutrons impinging the sample are
+onances differs. The specific choice of this branching for a                captured (see Fig. 6). The capture yield of the 20 mm 197 Au
+fixed realization is called a subrealization.                               sample has been obtained for each detector and analysed
+   FP H W T is estimated by obtaining the deviation of the                  with SAMMY [44] leaving the normalization factor free to
+weighted response from Nc simulated cascades (of the same                   vary. The resulting normalization factors provide the values
+subrealization) compared to the expected value without con-                 of FB I F , which agree within 1.4% for individual detectors,
+sidering any of the effects listed above, that is:                          yielding an average value of FB I F = 0.645(9). The same
+                                                                            procedure was performed to the capture yield of the 80 mm
+                  Nc              c
+                  i        j W j Ri j                                       diameter gold sample, which is larger than the beam diameter,
+FP H W T =                              ,                            (5)
+                        Nc E c                                              obtaining 1.003(3), in a perfect agreement with the expected
+                                                                            value of 1.
+where Ricj is the discretized detector response to the cascade                 The FB I F value for the chromium samples is then consid-
+i of energy E c weighted by W j , and j is the number of bins               ered as that of the 20 mm gold sample because they feature
+of Ricj . The values of FP H W T for each sample and detector               the same diameter. However, this requires the chromium and
+are summarized in Table 4. Equation (5) has also been used                  gold samples to be perfectly aligned with respect to each
+to estimate the systematic uncertainty associated to the WF                 other, something that is achieved within 0.5 mm using an
+accuracy, given by its deviation from the unity when consid-                alignment laser system. Adopting the description of the beam
+ering the full simulated response of the cascades, without any              profile from Guerrero et al. [26], the associated uncertainty
+detection threshold. By doing so for the 197 Au and chromium                in FB I F is conservatively estimated as 2%.
+cascades, an average value of 1.7% has been considered as
+the uncertainty of the WF.                                                  3.5 Capture yield: PWHT implementation for 50,53 Cr
+   In the particular case of chromium, the determination of
+FP H W T is not as straightforward as for 197 Au, because the               The implementation of the PHWT enhances the statistical
+capture cascades change significantly between resonances                    fluctuations of the data because the weights are assigned
+with the same spin and parity. This is because the level den-               in a signal-by-signal basis, something that has been stud-
+sity is relatively small, and the cascade pattern is strongly               ied in detail recently by Mendoza et al. [52]. Having limited
+
+
+123
+Eur. Phys. J. A        (2026) 62:5                                                                                                  Page 9 of 19    5
+
+
+
+
+Fig. 5 Left: Deposited energy (E dep ) spectra of the three main s-waves   ated with NuDEX. Right: Simulated E dep spectra of the same thermal
+resonances and a sum of the cascades of multiple p-wave resonances         neutron cascade and 3 additional NuDEX subrealizations, equivalent to
+of 53 Cr, along with a simulated thermal neutron capture cascade gener-    different resonances
+
+
+
+                                                                                                          8
+
+
+
+
+                                                                            Statistical uncertainty (%)
+                                                                                                          7
+
+                                                                                                          6
+
+                                                                                                          5
+
+                                                                                                          4
+                                                                                                                                                        50
+                                                                                                          3                                              Cr
+                                                                                                                                                        53
+                                                                                                                                                         Cr
+                                                                                                          2
+                                                                                                           0   10   20   30 40 50 60 70            80    90 100
+                                                                                                                         Neutron energy (keV)
+Fig. 6 Capture yield corresponding to the 20 mm and 80 mm diameter         Fig. 7 Statistical uncertainties extracted from the resonance area of
+197 Au samples fitted with SAMMY to get the Beam Interception Factor       50 Cr and 53 Cr, corresponding to the uncertainty of each W F . These
+                                                                                                                                         r es
+(FB I F )                                                                  were considered in the overall uncertainty of the final capture yield
+
+
+statistics when applying the PHWT is equivalent to sampling
+poorly the detector response. This becomes critical when
+the statistics are very limited, causing the overall weight-               weighted yields. This method is a generalization of the
+ing to vary significantly between neighbouring bins. As a                  Average Weighting Factor (AWF) technique introduced in
+consequence, fluctuations on individual points are enhanced,               Ref. [54]. Our method is useful for nuclei where the detec-
+inducing deformations in the shape of the resonances after the             tion efficiency changes significantly between individual res-
+weighting process. In our case, this issue is severely affect-             onances, as in the case of chromium, so it works very well
+ing the yield above ∼20 keV due to the limited statistics in               for isolated resonances. Obviously, the RWF can only be cal-
+combination with a significant contribution of high-energy                 culated for resonances with enough statistics so W Fr es can
+γ -rays to chromium spectra.                                               be accurately extracted, and otherwise the AWF had to be
+   As shown with detail in Ref. [53], we can suppress the fluc-            used instead, as it is done in the valleys between resonances.
+tuations in weighted counts Cw by defining energy regions                  We have included an additional systematic uncertainty in the
+where the detection efficiency is constant. We have devel-                 capture yield, corresponding to the statistics of each reso-
+oped a new method in which, instead of applying directly the               nance as it affects the W Fr es . This is shown in Fig. 7. Since
+PHWT calculated in narrow neutron energy bins, we deter-                   the statistics of the main s-wave resonances located between
+mine a weighting factor W Fr es independently for each res-                1 and 10 keV are much higher, they are not significantly
+onance: i.e. a resonance weighting factor (RWF) is applied.                affected by the fluctuations, so the yield in that region has
+The W Fr es factors are obtained by computing the ratio                    been obtained applying the “standard” PHWT, and thus is
+between the area of each resonance in the unweighted and                   not affected by this additional uncertainty.
+
+
+                                                                                                                                                        123
+  5   Page 10 of 19                                                                         Eur. Phys. J. A      (2026) 62:5
+
+
+Table 5 Contributions to the systematic uncertainty of the capture      isotopic composition of the samples and the self-shielding
+yields                                                                  and multiple-scattering effects. With SAMMY it is also pos-
+Contribution                                     Syst. unc. (%)         sible to include the residual background present in the yield
+                                         50 Cr               53 Cr      (see Sect. 3.2) by fitting the valleys between resonances.
+
+Sample thickness                         0.4                 0.2        4.1 Resonance analysis with SAMMY
+Beam monitoring                          2.5                 2.5
+Neutron flux shape                       2                   2          One of the main goals of this measurement was to minimize
+Saturated Resonance Method               1.5                 1.5        the multiple-scattering effects in the capture yield. For this
+Sample alignment                         2                   2          purpose, two samples with different thickness were used for
+PHWT                                                                    each isotope. The region with the wide s-wave resonances
+ PHWT implementation                     1.7                 1.7        between 1 and 10 keV was analysed using the very thin sam-
+ Cr cascades  FP H W T                  1                   1          ples, so multiple-scattering effects are much less relevant.
+RWF                                      2.3–8               2.1–8      The rest up to 100 keV was analysed with the thick samples.
+Overall (1–10 keV)                       5                   5              For each resonance, both neutron n and capture γ
+Overall (10–100 keV)                     5–9                 5–9        widths can be fitted, but if γ  n as is the case for
+                                                                        the majority of chromium resonances, the radiative kernel
+As described in Sect. 3.5, the RWF correction applies only to neutron
+energies above 10 keV                                                   is strongly dominated by γ (see Eq. (6)). Therefore, we
+                                                                        tried to fit γ and to fix n to the value of the evaluations.
+                                                                        When the mentioned condition did not apply or the fitting
+   To summarize:                                                        was not satisfactory, then both widths were fitted, with the
+                                                                        subsequent correlation between the two parameters. The res-
+ • The capture yield between 1 and 10 keV, which is the most            onance energy E n was fitted in all cases.
+   critical region, has been extracted applying the standard                The resonance parameters from JEFF-3.3 [13] and
+   PHWT to the thin samples measurements.                               CENDL-3.2 [17] evaluations were used as a initial guess
+ • For the range between 10 and 100 keV, the capture yield              for the Bayesian fit, choosing the ones resulting in the best
+   has been extracted from the thick samples. Parameters of             result. The spin was kept as in the evaluations, unless the fit
+   42 resonances have been analysed using the new RWF                   was not satisfactory or the evaluations do not agree, in which
+   technique, and the remaining ones (with poor statistics)             case was changed (not fitted) to provide a better result.
+   along with the data between resonances have been anal-                   A total of 33 resonances have been observed and anal-
+   ysed by the AWF technique. The capture yield in this                 ysed for 50 Cr and 51 for 53 Cr. The complete list of reso-
+   region has an additional systematic uncertainty because              nance parameters (with their correlation when applicable)
+   of this procedure (see Table 5).                                     and radiative kernels (see Sect. 4.3) are listed in Tables 7
+                                                                        and 8 of the Appendix.
+3.6 Systematic uncertainty
+                                                                        4.2 Results and discussion between 1 and 10 keV
+The different sources of systematic uncertainties have been
+described throughout the text, and are summarized in Table 5.           The range between 1 and 10 keV is the most important
+The estimation of uncertainties is conservative but still yields        for criticality benchmarks because of a cluster of strong s-
+an overall accuracy between 5% and 9% in the energy range               wave resonances in both 50 Cr and 53 Cr. These resonances
+of interest (1–100 keV). This is indeed within the 8–10%                are also the main source of multiple-scattering effects, which
+requested in the NEA High Priority Request List (HPRL)                  severely affected previous measurements. The measured cap-
+motivating this experiment.                                             ture yield with the corresponding SAMMY fit are displayed
+                                                                        and compared with the expected yields from the JEFF-3.3,
+                                                                        CENDL-3.2 and INDEN [11] evaluations in the top panels
+4 Resonance analysis                                                    of Fig. 8. The figure illustrates very clearly the large differ-
+                                                                        ence between evaluations. In this particular region, our result
+The resonances in the capture yield were analysed with the              for 50 Cr is in very good agreement with JEFF-3.3 but signifi-
+multilevel multichannel R-matrix code SAMMY [44]. The                   cantly deviates from the other evaluations. Note that although
+code allows for a Bayesian fitting of the capture yield in the          the shape of the resonance is very different from CENDL-3.2,
+Resolved Resonance Region (RRR) using the Reich-Moore                   the resonance parameters are such that the resonance kernel
+R-matrix approximation [55], including several experimen-               (see Sect. 4.4) is in very good agreement with this evaluation.
+tal effects like the Doppler and RF broadening, the multi-              Regarding 53 Cr, the best agreement, but surely not perfect,
+
+
+123
+Eur. Phys. J. A      (2026) 62:5                                                                       Page 11 of 19    5
+
+
+is reached with CENDL-3.2. Notably, for both isotopes the            be observed in our data. As these resonances are very weak,
+INDEN evaluation clearly overestimates the cross sections.           we can neither confirm nor deny their existence due to low
+The structures at 1.6 keV and 2.6 keV correspond to the first        statistics. We have not included them in our list of resonance
+resonances of 52 Cr and 63 Cu impurities. The structure vis-         parameters.
+ible at 6 keV in the 50 Cr-thick spectrum is suspected to be
+some Al impurities in addition to the effect of the aluminium        4.4 Radiative kernels
+windows of the beam pipe.
+    To illustrate the problems related to the use of thick sam-      A quantitative comparison of the measured and evaluated
+ples in previous measurements (significantly thicker than all        cross sections in the RRR can be made by using the radia-
+of our samples), the resonance parameters from the analysis          tive kernel K γ , which is proportional to the integral of the
+of the thin samples has been used in SAMMY to predict the            resonance and is defined as
+yield corresponding to our thick samples. As shown at the
+middle panels of Fig. 8, the predictions do not reproduce our                   γ n
+                                                                     Kγ = gJ           ,                                          (6)
+spectra with the parameters deduced from our thin sample,                      γ + n
+specially for the 53 Cr case, evidencing the limited capability
+                                                                                                              2J +1
+of SAMMY for estimating accurately the multiple-scattering           where g J is the spin factor g J = (2i+1)(2I   +1) , with i = 1/2
+interactions prior to the neutron capture for very thick sam-        and I the spin of the neutron and the target nucleus respec-
+ples. The total capture yield can be expressed at the sum of         tively, and J the total angular momentum of the resonance.
+individual components Yi as Y (E n ) =          i Yi (E n ), where   We have compared the ratio between the K γ from this work
+the index i indicates the number of scatterings before the           and the evaluations as a function of the scattering-to-capture
+capture. To better visualize the importance of the multiple-         probability n / γ . This way, we can identify issues related
+scattering effects, we display in the bottom panels of Fig. 8        to neutron scattering. The result is shown in Fig. 10 along
+the fraction of the total capture yield that corresponds to Y0 ,     with the weighted mean value of the ratio, using the uncer-
+i.e., the fraction of captures without any previous scatter-         tainty of the widths fitted by SAMMY as the weighting factor
+ing. It is clear that the multiple-scattering components are an      (only the resonances for which at least one width have been
+important contribution to the capture yield in our thick sam-        fitted are considered in the calculations).
+ples, contributing in some regions by more than 50% to the               The values for 50 Cr show an overestimation of the previous
+yield. For illustration, the figure also shows Y0 (based on our      evaluations with respect to this work, of about 7% for JEFF-
+parameters from the thin samples) that would correspond to           3.3 and CENDL-3.2 and almost 40% for INDEN. The devia-
+the samples used in the previous experiments [6–10]. These           tion is dominated by the main s-wave resonance at 5.64 keV
+samples were 8–30 and 7–12 times thicker than our thin 50 Cr         (n / γ ≈ 500), which is in perfect agreement with the first
+and 53 Cr samples, respectively.                                     two libraries but 40% lower than INDEN (as mention above,
+                                                                     from 10 keV onwards JEFF-3.3 and INDEN share the same
+4.3 Results and discussion between 10 and 100 keV                    resonance parameters). We must point out that the p-wave
+                                                                     resonances at 5.46 and 9.31 keV have been omitted from this
+From 10 keV onwards, we used the yield of the thick samples          analysis because their kernel varies so much between evalua-
+to perform the resonance analysis, because of the much better        tions that the ratios deviate about a factor 4 from the average,
+statistics.                                                          probably because their parameters are greatly influenced by
+   The results for 50 Cr (see the left panels of Fig. 9) evidence    the main s-wave resonance. There is not any clear trend as a
+clear discrepancies between our data, well reproduced by the         function of the scattering-to-capture ratio.
+SAMMY fits, and the evaluations, of which JEFF-3.3 and                   For the 53 Cr case, where the evaluations feature important
+INDEN share the same resonance parameters. Furthermore,              differences, our kernels are on average 35% larger than JEFF-
+we report 3 resonances of 50 Cr, clearly visible in our data         3.3, 10% lower than CENDL-3.2 and around 60% lower than
+(see for example the one indicated with an arrow at 64 keV)          INDEN. It is important to notice that our data deviates much
+but not present in JEFF-3.3. These were reported in JEFF-            more from the evaluations based on the data from Guber
+3.1 [56], but got removed from the newer versions of the             et al. [10] (JEFF-3.3 and INDEN) than from CENDL-3.2,
+library like JEFF-3.2 [13] and JEFF-3.3.                             based on the older measurements. In addition, there is an
+   In the case of 53 Cr (see right panels of Fig. 9), there are      apparent decrease of the kernel ratio as a function of n / γ
+again clear differences between our data and the evaluations.        for the INDEN case. This could indicate an overestimation of
+The comparison indicates a clear overestimation of the cross         the neutron-scattering effects by this evaluation, but the lack
+section by the INDEN evaluation. Furthermore, there are 9            of statistics in some of the resonances makes it difficult to
+resonances of 53 Cr (two of them marked with arrows at 41.8          completely confirm this issue, so a revision by the evaluators
+and 86.2 keV) included in JEFF-3.3 and INDEN that cannot             is recommended.
+
+
+                                                                                                                            123
+  5   Page 12 of 19                                                                                                                            Eur. Phys. J. A          (2026) 62:5
+
+                                   1.2                                           50                                   This work                                  53
+                                              This work                               Cr-thin                                                                         Cr-thin
+
+
+
+
+                  10-3
+
+
+
+
+                                                                                                10-3
+                                     1
+                                              SAMMY fit                                                         1.5   SAMMY fit
+                                              JEFF-3.3                                                                JEFF-3.3
+                                              CENDL-3.2                                                               CENDL-3.2
+                                   0.8
+
+
+
+                   Capture yield
+
+
+
+
+                                                                                                Capture yield
+                                              INDEN                                                               1   INDEN
+                                   0.6
+
+                                   0.4
+                                                                                                                0.5
+                                   0.2
+
+                                    3                                            50                              6                                               53
+                                              This work                              Cr-thick                              This work                                 Cr-thick
+                  10-3
+
+
+
+
+                                                                                                10-3
+                                   2.5        50
+                                                   Cr-thin RP                                                    5         53
+                                                                                                                                Cr-thin RP
+
+                                    2                                                                            4
+                   Capture yield
+
+
+
+
+                                                                                                Capture yield
+                                   1.5                                                                           3
+
+                                     1                                                                           2
+
+                                   0.5                                                                            1
+
+
+                                     1                                                                            1
+
+                                   0.8                                                                          0.8
+
+
+
+
+                                                                                                Y0 /Ytot
+                  Y0 /Ytot
+
+
+
+
+                                         50
+                                          Cr-thin
+                                   0.6   50
+                                          Cr-thick
+                                                                                                                0.6   53
+                                                                                                                       Cr-thin
+                                                                                                                      53
+                                         Stieglitz                                                                     Cr-thick
+                                   0.4                                                                          0.4
+                                         Beer                                                                         Stieg./Beer/Gub.
+                                   0.2   Kenny                                                                  0.2   Kenny
+                                         Brusegan                                                                     Brusegan
+                                    0                                                                            0
+                                     1        2       3         4   5   6   7    8      9                         1   2              3     4     5    6     7    8      9
+                                                          Neutron energy (keV)                                                           Neutron energy (keV)
+
+Fig. 8 Top: Capture yield of 50 Cr (left) and 53 Cr (right) thin samples                               SAMMY using the RP from the thin sample fitting. Bottom: Fraction
+measured at n_TOF and fitted with SAMMY, compared with the pre-                                        of the capture yield corresponding to the captures without scattering,
+dictions using the resonance parameters (RP) from evaluations. Mid-                                    for the samples used at n_TOF samples and in the previous measure-
+dle: Capture yield of the thick samples compared to the prediction of                                  ments [6–10]
+
+
+
+4.5 Integral cross sections (MACS)                                                                     for 53 Cr yields MACS values of 30.9 and 30.8 mb. In both
+                                                                                                       cases the values are in agreement within a few percent and
+As discussed in Ref. [23], an integral cross section mea-                                              thus the average is adopted:
+surement is very useful to assess evaluations which present
+large discrepancies. In our case, the Maxwellian Averaged                                              MACS30 (50 Cr) = 35.0(24) mb,                                                  (8)
+Cross Section at 30 keV (MACS30 ), commonly used in stellar                                              MACS30 ( Cr) = 30.9(22) mb.
+                                                                                                                                53
+                                                                                                                                                                                      (9)
+nucleosynthesis calculations, is especially valuable because
+the chromium resonances contributing to benchmark experi-                                               The uncertainty is difficult to estimate, because it is not
+ments also strongly contribute to this MACS. We have calcu-                                            only related to that of the capture yield but also to the fitting
+lated the MACS30 from our new cross section and the eval-                                              process with SAMMY. Since the uncertainty of the yield
+uations as                                                                                             varies between 5% and 9%, a value of 7% has been adopted
+                                    ∞     −E n /kT σ (E )dE                                            as the uncertainty of the MACS.
+          2                        0 En e               n   n
+MACSkT = √                             ∞      −E   /kT
+                                                              ,                          (7)              Our results are compared in Table 6 and Fig. 11 to the
+           π                          0 En e
+                                                 n     dE n                                            MACS calculated from the cross sections libraries and from
+                                                                                                       the only experimental value of the MACS of 50 Cr by Pérez-
+where E n is the neutron energy in the centre-of-mass system
+                                                                                                       Maroto et al. [23].
+and σ (E n ) is the point-wise capture cross section. Since the
+measurement described herein only covers the region below
+                                                                                                                • Regarding 50 Cr, our MACS30 is in clear disagreement
+E n = 100 keV, we have used JEFF-3.3 and CENDL-3.2
+                                                                                                                  (30% lower) with the recent INDEN evaluation, and 8–
+to extrapolate the measured cross section up to 300 keV
+                                                                                                                  9% lower, slightly beyond one standard deviation, than
+and evaluate the difference in the MACS when using one
+                                                                                                                  JEFF-3.3 and CENDL-3.2. Our value is then in a remark-
+or another evaluation for the extrapolation.
+                                                                                                                  able agreement within uncertainties with the MACS30
+   The results for 50 Cr are 34.3 and 35.6 mb when extrapo-
+                                                                                                                  value of Pérez-Maroto et al. obtained recently by activa-
+lating with JEFF-3.3 or CENDL-3.2, respectively. The same
+                                                                                                                  tion at the CNA HiSPANoS facility.
+
+
+
+123
+Eur. Phys. J. A                          (2026) 62:5                                                                                                                       Page 13 of 19             5
+
+                                             10                                                                                      10
+                                                  50                                                                                       53
+                                                   Cr (this work)                                                                           Cr (this work)
+                                       1.5        SAMMY fit                                                                                SAMMY fit
+                                                  JEFF-3.3                                                                                 JEFF-3.3
+                                                                                                                               6
+
+
+                  Capture yield 10-3
+
+
+
+
+                                                                                                         Capture yield 10-3
+                                                  CENDL-3.2                                                                                CENDL-3.2
+                                                                                                                                           INDEN
+
+                                         1
+                                                                                                                               4
+
+
+                                       0.5
+                                                                                                                               2
+
+
+                                        0                                                                                      0
+                                                       24        24.2   24.4    24.6      24.8      25                                          14.4       14.5     14.6     14.7             14.8
+                                                                 Neutron energy (keV)                                                                   Neutron energy (keV)
+                                             10                                                                                      10
+                                       2.5        50
+                                                   Cr (this work)                                                             1.5          53
+                                                                                                                                             Cr (this work)
+                                                  SAMMY fit                                                                                SAMMY fit
+                                                  JEFF-3.3                                                                                 JEFF-3.3
+                                        2
+                  Capture yield 10-3
+
+
+
+
+                                                                                                         Capture yield 10-3
+                                                  CENDL-3.2                                                                                CENDL-3.2
+                                                                                                                                           INDEN
+                                                                                                                                1
+                                       1.5
+
+                                         1
+                                                                                                                              0.5
+                                       0.5
+
+                                        0                                                                                      0
+                                                        35.2          35.4      35.6        35.8                                    41.5               42       42.5       43            43.5
+                                                                 Neutron energy (keV)                                                                   Neutron energy (keV)
+                                             10                                                                                      10
+                                                  50
+                                                   Cr (this work)                                                               1                                          53
+                                                                                                                                                                             Cr (this work)
+                                                  SAMMY fit                                                                                                                SAMMY fit
+                                       0.4        JEFF-3.3                                                                                                                 JEFF-3.3
+                                                                                                                              0.8
+                  Capture yield 10-3
+
+
+
+
+                                                                                                         Capture yield 10-3
+
+
+
+
+                                                  CENDL-3.2                                                                                                                CENDL-3.2
+                                                                                                                                                                           INDEN
+                                       0.3
+                                                                                                                              0.6
+                                       0.2
+                                                                                                                              0.4
+
+                                       0.1
+                                                                                                                              0.2
+
+                                        0
+                                                                                                                               0
+                                                  62              63       64        65            66                                 62             63     64      65      66           67
+                                                                 Neutron energy (keV)                                                                  Neutron energy (keV)
+                                             10                                                                                      10
+                                                  50
+                                                   Cr (this work)                                                             0.8          53
+                                                                                                                                             Cr (this work)
+                                                  SAMMY fit                                                                                SAMMY fit
+                                       0.3        JEFF-3.3                                                                                 JEFF-3.3
+                  Capture yield 10-3
+
+
+
+
+                                                                                                         Capture yield 10-3
+
+
+
+
+                                                  CENDL-3.2                                                                   0.6          CENDL-3.2
+                                                                                                                                           INDEN
+
+                                       0.2
+                                                                                                                              0.4
+
+                                       0.1
+                                                                                                                              0.2
+
+
+                                        0                                                                                      0
+                                                  86        88     90    92    94    96      98                                     84          86     88 90 92 94 96               98        100
+                                                                 Neutron energy (keV)                                                                   Neutron energy (keV)
+
+Fig. 9 50 Cr (left) and 53 Cr (right) capture yield fitted with SAMMY, along with the one predicted using JEFF-3.3, CENDL-3.2 and INDEN
+resonance parameters for comparison. The arrows indicate some resonance not present in the evaluations but visible in the n_TOF data in the case
+of 50 Cr, or the opposite situation in the case of 53 Cr. See text for more details
+
+
+ • Regarding 53 Cr, our data is only in agreement with the                                                               These results confirm the trends that were observed when
+   CENDL-3.2 evaluation. A significant disagreement is                                                                studying the radiative kernels, suggesting clearly that the
+   found with both JEFF-3.3 (20% lower than our result)                                                               recent increase in the neutron capture cross section proposed
+   and INDEN (70% larger) evaluations.                                                                                by INDEN is inappropriate for both 50 Cr and 53 Cr.
+
+
+                                                                                                                                                                                                         123
+  5   Page 14 of 19                                                                                         Eur. Phys. J. A       (2026) 62:5
+
+
+
+
+Fig. 10 Ratio of radiative kernels obtained in this work and reported in the different evaluations as function of the scattering-to-capture ratio. The
+solid lines represent the standard deviation of the weighted mean value. See text for more details
+
+                                         CENDL-3.2 JEFF-3.3       INDEN                          JEFF-3.3   CENDL-3.2     INDEN
+
+
+
+                    This work (n_TOF)
+
+
+                                                                                 This work (n_TOF)
+
+
+                  Perez-Maroto (2025)
+
+
+                                    32   34    36      38 40 42 44     46   48                   20 25 30 35 40 45 50 55 60 65
+                                                  50                                                      53
+                                                      Cr MACS30 (mb)                                        Cr MACS30 (mb)
+
+
+Fig. 11 MACS30 comparison between the values obtained in this work for 50,53 Cr, the 50 Cr activation measurement and the values derived from
+evaluations
+
+
+5 Summary and conclusions                                                          surements, thus strongly suppressing the multiple-scattering
+                                                                                   effects that affected the previous measurements causing the
+A neutron capture time-of-flight measurement of 50 Cr and                          discrepancies present in the evaluated cross section libraries.
+53 Cr has been successfully performed at the n_TOF-EAR1                               The capture yield has been measured from 1 to 100 keV
+facility of CERN. The capture set-up consisted on four C6 D6                       with an accuracy between 5 and 9%, fulfilling the require-
+Total Energy detectors characterized by their very low neu-                        ments of the NEA HPRL request. A total of 33 resonances
+tron sensitivity. Two highly enriched chromium oxide sam-                          of 50 Cr and 51 resonances of 53 Cr have been identified and
+ples were used for each isotope: a very thin one was used to                       analysed with SAMMY, resulting in a new set of resonance
+analyse the yield between 1 and 10 keV, and a thicker one                          parameters. Overall, the comparison of radiative kernels indi-
+for the rest of the neutron energy range up to 100 keV. All                        cates a 50 Cr capture cross section ∼7% lower than JEFF-3.3
+samples were thinner than any of those used in previous mea-                       (and thus ENDF/B-VIII.0, JENDL-5) and CENDL-3.2, and
+                                                                                   almost 40% lower than INDEN (and thus ENDF/B-VIII.1).
+                                                                                   Very similar difference is also reached when the comparison
+Table 6 MACS30 values of 50 Cr and 53 Cr obtained in this work, com-
+                                                                                   is made for the MACS30 integral cross section. On the other
+pared to the values extracted from the evaluations and the only 50 Cr              hand, the MACS30 extracted from the 50 Cr n_TOF differen-
+activation measurement available                                                   tial cross section measurement is in an excellent agreement
+MACS30 (mb)                                   50 Cr                53 Cr           with that obtained recently by neutron activation at CNA
+                                                                                   HiSPANoS [23].
+Evaluations                                                                           The discrepancies with the evaluations are much larger
+  JEFF-3.3 (2017)                             38.2                 25.9            in the case of 53 Cr. According to the radiative kernels, our
+  CENDL-3.2 (2020)                            37.7                 31.5            cross section is on average 35% larger than JEFF-3.3 (and
+  INDEN (2023)                                45.0                 51.7            thus ENDF/B-VIII.0, JENDL-5), 10% lower than CENDL-
+Activation @HiSPANoS                                                               3.2 and a remarkable 60% lower than INDEN (and thus
+  Pérez-Maroto et al. (2025)                  37.1(20)             –               ENDF/B-VIII.1). When comparing the MACS30 values, a
+ToF @n_TOF                                                                         very good agreement is found with CENDL-3.2, while our
+  This work                                   35.0(24)             30.9(22)        result is 70% larger than the one expected from INDEN.
+
+
+
+123
+Eur. Phys. J. A      (2026) 62:5                                                                             Page 15 of 19      5
+
+
+    The sizeable increase in the chromium cross sections pro-           Appendix A Resonance parameters and kernels
+posed in the recent INDEN evaluation is not supported by
+the results shown herein. Therefore, a re-evaluation of these           See Tables 7 and 8.
+cross sections using the new experimental data might con-
+tribute to solve the actual issues with the criticality safety
+benchmarks sensitive to chromium and stainless steel.
+
+
+Table 7 Resonance parameters
+                                   E (keV)             J                   γ (eV)           n (eV)             Corr. (%)         K γ (eV)
+of 50 Cr obtained in this work
+                                   5.464(5)            1.5        1         0.9(3)            0.0315(6)           − 20              0.61(3)
+                                   5.581(6)            0.5        0         3.226(15)         1636(11)            21                3.220(16)
+                                   9.306(9)            0.5        1         1.2(7)            0.0539(18)          − 28              0.0516(18)
+                                   18.63(2)            1.5        1         0.318(5)          5.400               –                 0.601(16)
+                                   19.23(2)            0.5        1         0.394(8)          2.740               –                 0.344(5)
+                                   21.85(2)∗           0.5        1         0.370             0.039(7)            –                 0.035(5)
+                                   24.08(2)+@          1.5        1         0.170             0.049               –                 0.076
+                                   24.88(2)•           1.5        1         0.203(9)          0.360               –                 0.260(10)
+                                   28.48(3)            0.5        1         0.598(20)         392                 –                 1.85(8)
+                                   33.49(3)            1.5        1         0.454(13)         9.300               –                 0.87(5)
+                                   35.48(3)            1.5        1         0.53(3)           1.250               –                 0.74(4)
+                                   35.65(4)            0.5        1         0.48(3)           5.000               –                 0.436(25)
+                                   37.57(4)            0.5        0         1.85(8)           2300                –                 0.75(4)
+                                   40.65(4)            1.5        1         0.348(16)         39(7)               –                 0.69(6)
+                                   46.74(5)            1.5        1         0.53(3)           0.900               –                 0.67(3)
+                                   50.07(5)            1.5        1         0.271(14)         1.570               –                 0.462(8)
+                                   53.62(5)•           1.5        1         0.59(6)           1.180               –                 0.79(7)
+                                   55.13(5)            0.5        0         0.76(4)           281                 –                 0.75(4)
+                                   59.21(6)            1.5        1         0.578(19)         11.200              –                 0.110(6)
+                                   63.29(6)            1.5        1         0.270(19)         10.000              –                 0.53(7)
+                                   64.08(6)∗†          0.5        1         0.370             0.250               –                 0.149
+                                   64.85(6)            0.5        0         0.60(4)           43.000              –                 0.59(4)
+                                   65.87(7)            1.5        1         0.490(23)         33.100              –                 0.96(9)
+                                   68.24(7)            0.5        1         0.44(13)          1.800               –                 0.35(7)
+                                   70.28(7)            0.5        1         0.88(9)           1.230               –                 0.513(18)
+                                   73.35(7)            1.5        1         0.442(23)         9.500               –                 0.84(8)
+                                   75.38(7)∗           0.5        1         0.46(5)           4.200               –                 0.41(4)
+                                   77.86(8)            0.5        1         0.52(14)          14.200              –                 0.50(12)
+                                   79.08(8)            0.5        1         0.68(4)           100                 –                 0.67(4)
+                                   88.69(9)            1.5        1         0.43(4)           5.340               –                 0.79(13)
+                                   90.33(9)            1.5        1         0.64(11)          2.170               –                 0.98(20)
+                                   94.95(9)@           0.5        0         0.967             2200                –                 0.967
+                                   98.71(10)           0.5        1         1.82(21)          2.300               –                 1.02(4)
+                                   The uncertainty of the resonance energy has been considered as 0.1% based on time-to-energy calibration. The
+                                   uncertainty of the resonance widths is the one obtained in the SAMMY fitting. If a value has no uncertainty
+                                   it means that it has not been fitted but adopted from an evaluated library (see Sect. 4.3)
+                                   +) γ and n from JEFF-3.3; @) γ and n from CENDL-3.2; †) γ and n from JEFF-3.1; •) Energy
+                                   discrepancy; ∗) Removed from JEFF-3.2
+
+
+
+
+                                                                                                                                    123
+  5   Page 16 of 19                                               Eur. Phys. J. A        (2026) 62:5
+
+
+Table 8 Resonance parameters
+                                 E (keV)      J      γ (eV)     n (eV)           Corr. (%)          K γ (eV)
+of 53 Cr obtained in this work
+                                 4.033(4)     1   0   3.089(12)   1332(8)           7                  1.1558(17)
+                                 5.677(7)     2   0   0.541(7)    143(3)            29                 0.337(3)
+                                 6.857(7)     1   0   3.31(3)     906(13)           53                 1.236(5)
+                                 8.210(8)     2   0   1.680(20)   1091(18)          35                 1.049(8)
+                                 12.11(1)     2   1   0.430(6)    4.500             –                  0.2452(17)
+                                 12.96(1)     2   1   0.212(7)    0.59(6)           − 64               0.097(11)
+                                 14.66(1)•    1   1   0.343(7)    3.200             –                  0.1161(7)
+                                 16.04(2)∗    1   1   0.029(3)    0.393             –                  0.0100(3)
+                                 19.71(2)     2   0   0.708(11)   104               –                  0.439(4)
+                                 20.23(2)     3   1   0.406(6)    6.600             –                  0.335(4)
+                                 22.49(2)     2   1   0.208(19)   0.840             –                  0.104(4)
+                                 24.34(2)∗    0   1   0.58(5)     0.66(6)           − 44               0.0388(8)
+                                 25.90(3)     2   0   0.40(3)     195               –                  0.250(5)
+                                 27.28(3)     1   0   1.11(3)     680               –                  0.416(4)
+                                 28.79(3)∗    1   1   5.7(6)      0.478(15)         − 13               0.1656(19)
+                                 28.89(3)     0   1   1.85(10)    4.0(4)            − 64               0.158(4)
+                                 29.49(3)     2   0   0.894(19)   350               –                  0.557(7)
+                                 31.60(3)     3   1   0.268(8)    8.748             –                  0.227(5)
+                                 32.17(3)     3   1   0.241(8)    2.700             –                  0.194(5)
+                                 35.04(3)     3   1   0.221(12)   3.210             –                  0.181(8)
+                                 37.84(4)     3   1   0.245(11)   12.000            –                  0.210(8)
+                                 42.47(4)     1   1   0.521(25)   6.210             –                  0.180(3)
+                                 43.30(4)     3   1   0.34(3)     1.500             –                  0.242(14)
+                                 47.22(5)     1   1   0.86(4)     34.900            –                  0.313(5)
+                                 47.79(5)∗+   3   1   2.427       0.025             –                  0.021
+                                 49.97(5)     3   1   0.257(11)   7.200             –                  0.217(8)
+                                 51.07(5)     1   1   0.46(3)     45.100            –                  0.169(4)
+                                 53.63(5)     1   1   0.93(4)     20.000            –                  0.334(5)
+                                 55.27(5)+    0   1   0.520       31.127            –                  0.064
+                                 55.87(6)+    0   1   0.520       48.510            –                  0.064
+                                 62.39(6)@    2   1   0.300       0.300             –                  0.097
+                                 62.63(6)     1   1   1.43(7)     4.817             –                  0.414(5)
+                                 64.83(6)     2   1   0.53(3)     4.657             –                  0.294(8)
+                                 65.51(7)     2   0   0.48(4)     4017              –                  0.300(17)
+                                 66.50(7)     3   1   0.308(17)   13.698            –                  0.263(12)
+                                 67.15(7)     2   1   0.44(3)     15.029            –                  0.269(9)
+                                 69.51(7)     1   1   0.92(6)     50.100            –                  0.340(14)
+                                 69.81(7)     2   1   1.86(11)    3.112             –                  0.728(6)
+                                 73.01(7)     1   1   0.59(4)     76.000            –                  0.219(6)
+                                 73.60(7)     1   0   1.04(9)     1200              –                  0.391(12)
+                                 74.43(7)     3   1   0.89(6)     1.76(18)          − 49               0.52(7)
+                                 74.53(7)     2   0   0.48(5)     1000              –                  0.301(18)
+                                 75.67(8)†    2   1   2.102       0.184             –                  0.106
+                                 76.62(8)+    1   1   0.494       0.287             –                  0.681
+                                 85.80(9)     1   1   0.193(16)   3.272             –                  0.455(6)
+                                 86.99(9)     1   0   2.48(24)    6500              –                  0.93(3)
+
+
+
+
+123
+Eur. Phys. J. A        (2026) 62:5                                                                                    Page 17 of 19      5
+
+
+Table 8 continued
+                                       E (keV)                 J                      γ (eV)           n (eV)           Corr. (%)          K γ (eV)
+
+                                       89.50(9)                2            1          0.65(6)           0.42(4)           −5                 0.160(4)
+                                       93.64(9)                2            0          0.82(5)           78.533            –                  0.507(21)
+                                       94.56(9)                2            0          0.40(4)           501               –                  0.248(14)
+                                       95.98(10)+@             0            1          0.890             33446             –                  0.111
+                                       98.40(10)               2            1          1.30(6)           19.570            –                  0.759(21)
+                                       The uncertainty of the resonance energy has been considered as 0.1% based on time-to-energy calibration. The
+                                       uncertainty of the resonance widths is the one obtained in the SAMMY fitting. If a value has no uncertainty
+                                       it means that it has not been fitted but adopted from an evaluated library (see Sect. 4.3)
+                                       +) γ and n from JEFF-3.3
+                                       @) γ and n from CENDL-3.2
+                                       †) γ and n from INDEN
+                                       •) Energy discrepancy
+                                       ∗) Not included in CENDL-3.2
+
+
+Acknowledgements This measurement has received funding from the                  3. A. Trkov, On the Benchmarking of New Evaluated Nuclear Data
+Euroatom research and training programme 2014-2018 under grant                      Libraries. INDC (NDS)-0751, IAEA, Vienna, Austria (2018)
+agreement No 847594 (ARIEL), and from the Spanish national projects                 https://doi.org/10.61092/iaea.wvm4-7mrk
+RTI2018-098117-B-C21, PID2019-104714GB-C22, PID2021-123879                       4. E. Dupont, M. Bossant, R. Capote, A. Carlson, Y. Danon, M.
+OB-C21 and PID2022-138297NB-C21. This work is also part of the                      Fleming, Z. Ge, H. Harada, O. Iwamoto, N. Iwamoto, HPRL—
+PhD thesis of P. Pérez-Maroto at Universidad de Sevilla, Spain [53],                International cooperation to identify and monitor priority nuclear
+funded through the FPI national Grant No PRE2019-089678. We also                    data needs for nuclear applications. EPJ Web Conf. 239, 15005
+acknowledge the National Science Centre, Poland (Grant No. UMO-                     (2020). https://doi.org/10.1051/epjconf/202023915005
+2021/41/B/ST2/00326). Support of funding agencies of all other insti-            5. NEA, Nuclear Data High Priority Request List—HPRL. https://
+tutes from the n_TOF Collaboration is gratefully acknowledged.                      www.oecd-nea.org/jcms/pl_68746/hprlapp
+                                                                                 6. R. Stieglitz, R. Hockenbury, R. Block, keV neutron capture and
+Funding Funding for open access publishing: Universidad de Sevilla/                 transmission measurements on 50 Cr, 52 Cr, 53 Cr, 54 Cr, 60 Ni and V.
+CBUA                                                                                Nucl. Phys. A 163(2), 592–624 (1971). https://doi.org/10.1016/
+                                                                                    0375-9474(71)90512-4
+Data availability statement Data will be made available on reasonable            7. H. Beer, R.R. Spencer, keV neutron radiative capture and total cross
+request. [Author’s comment: The dataset (experimental capture yield)                section of 50,52,53 Cr, 54,57 Fe, and 62,64 Ni. Nucl. Phys. A 240(1),
+will be upload to EXFOR as soon as the paper is published.]                         29–53 (1975). https://doi.org/10.1016/0375-9474(75)90435-2
+                                                                                 8. M. Kenny, B. Allen, A. Musgrove, R. Macklin, J. Halperin, Neu-
+Code availability statement Code/software will be made available on                 tron Capture by the Chromium Isotopes (Australian Atomic Energy
+reasonable request. [Author’s comment: The code/software generated                  Commission, Sydney, 1977)
+during and/or analysed during the current study is available from the            9. A. Brusegan, R. Buyl, F. Corvi, L. Mewissen, F. Poortmans, G.
+corresponding author on reasonable request.]                                        Rohr, R. Shelley, T. Veen, I.V. Marcke, High resolution neutron
+                                                                                    capture and total cross section measurements of 50 Cr, 52 Cr and
+Open Access This article is licensed under a Creative Commons Attri-                53 Cr. Radiat. Eff. 93(1–4), 297–304 (1986). https://doi.org/10.
+bution 4.0 International License, which permits use, sharing, adaptation,           1080/00337578608207476
+distribution and reproduction in any medium or format, as long as you           10. K.H. Guber, P. Koehler, D. Wiarda, J. Harvey, Neutron cross-
+give appropriate credit to the original author(s) and the source, pro-              section measurements on structural materials at ORELA. J. Korean
+vide a link to the Creative Commons licence, and indicate if changes                Phys. Soc 59(2(3)), 1685–1688 (2011). https://doi.org/10.3938/
+were made. The images or other third party material in this article                 jkps.59.1685
+are included in the article’s Creative Commons licence, unless indi-            11. G. Nobre, M.T. Pigni, D.A. Brown, R. Capote, A. Trkov, K.H.
+cated otherwise in a credit line to the material. If material is not                Guber, R. Arcilla, J. Gutierrez, A. Cuadra, G. Arbanas, Newly
+included in the article’s Creative Commons licence and your intended                evaluated neutron reaction data on chromium isotopes. Nucl. Data
+use is not permitted by statutory regulation or exceeds the permit-                 Sheets 173, 1–41 (2021). https://doi.org/10.1016/j.nds.2021.04.
+ted use, you will need to obtain permission directly from the copy-                 002
+right holder. To view a copy of this licence, visit http://creativecomm         12. L. Leal, H. Derrien, K. Guber, G. Arbanas, D. Wiarda, Evaluation of
+ons.org/licenses/by/4.0/.                                                           the chromium resonance parameters including resonance param-
+                                                                                    eter covariance. J. Korean Phys. Soc. 59(2), 1644–1648 (2011).
+                                                                                    https://doi.org/10.3938/jkps.59.1644
+                                                                                13. A.J. Plompen, O. Cabellos, C. De Saint Jean, M. Fleming, The
+                                                                                    joint evaluated fission and fusion nuclear data library, JEFF-3.3.
+References
+                                                                                    Eur. Phys. J. A 56(7), 1–108 (2020). https://doi.org/10.1140/epja/
+                                                                                    s10050-020-00141-9
+ 1. European Commission, Complementary climate change mitigation                14. D.A. Brown, M.B. Chadwick, R. Capote, A.C. Kahler, A. Trkov,
+    and adaptation taxonomy. Delegated Regulation - C(2022)631                      M.W. Herman, A.A. Sonzogni, Y. Danon, A.D. Carlson, M. Dunn,
+ 2. J.D. Bess, T. Ivanova, Current overview of ICSBEP and IRPhEP                    D.L. Smith, G.M. Hale, ENDF/B-VIII.0: the 8th major release of
+    benchmark evaluation practices. EPJ Web Conf. 239, 18002 (2020).                the nuclear reaction data library with CIELO-project cross sections,
+    https://doi.org/10.1051/epjconf/202023918002
+
+
+                                                                                                                                             123
+  5   Page 18 of 19                                                                              Eur. Phys. J. A         (2026) 62:5
+
+
+    new standards and thermal scattering data. Nucl. Data Sheets 148,      29. R.L. Macklin, J. Halperin, R.R. Winters, Absolute neutron cap-
+    1–142 (2018). https://doi.org/10.1016/j.nds.2018.02.001. (Special          ture yield calibration. Nucl. Inst. Methods 164(1), 213–214 (1979).
+    Issue on Nuclear Reaction Data)                                            https://doi.org/10.1016/0029-554X(79)90457-9
+15. O. Iwamoto, N. Iwamoto, S. Kunieda, F. Minato, S. Nakayama,            30. Mastinu, P., Prete, G., Guerrero, C., Massimi, C., Cano-Ott, D.,
+    Y. Abe, K. Tsubakihara, S. Okumura, C. Ishizuka, T. Yoshida,               Milazzo, P.M., Praena, J., García, A.R., Mingrone, F., Gramegna,
+    Japanese evaluated nuclear data library version 5: JENDL-5. J.             F., et al., The n_TOF Collaboration, New C6 D6 detectors: reduced
+    Nucl. Sci. Technol. 60(1), 1–60 (2023). https://doi.org/10.1080/           neutron sensitivity and improved safety. Technical report (2013)
+    00223131.2022.2141903                                                  31. R. Plag, M. Heil, F. Käppeler, P. Pavlopoulos, R. Reifarth, K.
+16. A. Blokhin, E. Gai, A. Ignatyuk, I. Koba, V. Manokhin, V. Pronyaev,        Wisshak, the n_TOF Collaboration, An optimized C6 D6 detec-
+    New version of neutron evaluated data library BROND-3.1. Yad.              tor for studies of resonance-dominated (n,γ ) cross-sections. Nucl.
+    Reak. Konst. 2(2), 62 (2016)                                               Instrum. Methods Phys. Res. Sect. A 496(2–3), 425–436 (2003).
+17. Z. Ge, R. Xu, H. Wu, Y. Zhang, G. Chen, Y. Jin, N. Shu, Y. Chen,           https://doi.org/10.1016/S0168-9002(02)01749-7
+    X. Tao, Y. Tian, CENDL-3.2: the new version of Chinese general         32. R. Macklin, J. Gibbons, Capture-cross-section studies for 30–220-
+    purpose evaluated nuclear data library. EPJ Web Conf. 239, 09001           keV neutrons using a new technique. Phys. Rev. 159(4), 1007
+    (2020). https://doi.org/10.1051/epjconf/202023909001                       (1967). https://doi.org/10.1103/PhysRev.159.1007
+18. IAEA, INDEN—International Nuclear Data Evaluation Network.             33. S. Marrone, P. Mastinu, U. Abbondanno, R. Baccomi, E.B. Marchi,
+    https://www-nds.iaea.org/INDEN/                                            N. Bustreo, N. Colonna, F. Gramegna, M. Loriggiola, S. Marigo,
+19. G. Nobre, D. Brown, R. Arcilla, R. Coles, B. Shu, Progress towards         A low background neutron flux monitor for the n_TOF facility
+    the ENDF/B-VIII.1 release. EPJ Web Conf. 294, 04004 (2024).                at CERN. Nucl. Instrum. Methods Phys. Res. Sect. A 517(1–3),
+    https://doi.org/10.1051/epjconf/202429404004                               389–398 (2004). https://doi.org/10.1016/j.nima.2003.09.060
+20. Joint Evaluated Fission and Fusion Project, JEFF-4.0 Evaluated         34. U. Abbondanno, G. Aerts, F. Álvarez, H. Alvarez, S. Andriamonje,
+    Data: Neutron Data. OECD Nuclear Energy Agency (2025).                     J. Andrzejewski, G. Badurek, P. Baumann, F. Bečvář, J. Benlliure,
+    https://doi.org/10.82555/e9ajn-a3p20                                       The data acquisition system of the neutron time-of-flight facil-
+21. J. Gómez-Camacho, J.G. López, C. Guerrero, J.L. Gutiérrez,                 ity n_TOF at CERN. Nucl. Instrum. Methods Phys. Res. Sect.
+    R. García-Tenorio, F.J. Santos-Arévalo, E. Chamizo, F. Ferrer,             A 538(1–3), 692–702 (2005). https://doi.org/10.1016/j.nima.2004.
+    M.D.C. Jiménez-Ramos, M. Balcerzyk, Research facilities and                09.002
+    highlights at the Centro Nacional de Aceleradores (CNA). Eur.          35. A. Masi, A. Almeida, R. Cevenini, E. Chiaveri, M. Donzé, S.
+    Phys. J. Plus 136(3), 273 (2021). https://doi.org/10.1140/epjp/            Gilardoni, A. Giraud, R. Losito, D. Macina, F. Marazita, The
+    s13360-021-01253-x                                                         CERN n_TOF facility data acquisition system, in JACoW Pub-
+22. M. Macías, B. Fernández, J. Praena, The first neutron time-of-flight       lishing ICALEPCS2017 Proceedings (2018). https://doi.org/10.
+    line in Spain: commissioning and new data for the definition of a          18429/JACoW-ICALEPCS2017-THPHA195
+    neutron standard field. Radiat. Phys. Chem. 168, 108538 (2020).        36. L. Mascetti, E. Cano, B. Chan, X. Espinal, A. Fiorot, H.G.
+    https://doi.org/10.1016/j.radphyschem.2019.108538                          Labrador, J. Iven, M. Lamanna, G.L. Presti, J. Mościcki, Disk stor-
+23. P. Pérez-Maroto, C. Guerrero, B. Fernández, A. Casanovas-Hoste,            age at CERN. J. Phys. Conf. Ser. 664, 042035 (2015). https://doi.
+    M. Stamati, Neutron activation as benchmark for cross section eval-        org/10.1088/1742-6596/664/4/042035
+    uations: demonstration through the MACS of 50 Cr for nuclear tech-     37. P. Žugec, C. Weiß, C. Guerrero, F. Gunsing, V. Vlachoudis, M.
+    nology applications. Phys. Lett. B (2025). https://doi.org/10.1016/        Sabate-Gilarte, A. Stamatopoulos, T. Wright, J. Lerendegui-Marco,
+    j.physletb.2025.139360                                                     F. Mingrone, Pulse processing routines for neutron time-of-flight
+24. P. Pérez-Maroto, C. Guerrero, A. Casanovas, B. Fernández, the              data. Nucl. Instrum. Methods Phys. Res. Sect. A Accel. Spec-
+    n_TOF Collaboration, Description and outlook of the 50,53 Cr(n,γ )         trom. Detect. Assoc. Equip. 812, 134–144 (2016). https://doi.org/
+    cross section measurement at n_TOF and HiSPANoS. EPJ                       10.1016/j.nima.2015.12.054
+    Web Conf. 294, 01004 (2024). https://doi.org/10.1051/epjconf/          38. I. Antcheva, M. Ballintijn, B. Bellenot, M. Biskup, R. Brun, N.
+    202429401004                                                               Buncic, P. Canal, D. Casadei, O. Couet, V. Fine, ROOT–A C++
+25. R. Esposito, M. Calviani, O. Aberle, M. Barbagallo, D. Cano-               framework for petabyte data storage, statistical analysis and visu-
+    Ott, T. Coiffet, N. Colonna, C. Domingo-Pardo, F. Dragoni, R.F.            alization. Comput. Phys. Commun. 180(12), 2499–2512 (2009).
+    Ximenes, Design of the third-generation lead-based neutron spal-           https://doi.org/10.1016/j.cpc.2009.08.005
+    lation target for the neutron time-of-flight facility at CERN. Phys.   39. J. Allison, K. Amako, J. Apostolakis, H. Araujo, P.A. Dubois, M.
+    Rev. Accel. Beams 24(9), 093001 (2021). https://doi.org/10.1103/           Asai, G. Barrand, R. Capra, S. Chauvie, R. Chytracek, Geant4
+    PhysRevAccelBeams.24.093001                                                developments and applications. IEEE Trans. Nucl. Sci. 53(1), 270–
+26. C. Guerrero, A. Tsinganis, E. Berthoumieux, M. Barbagallo, F.              278 (2006). https://doi.org/10.1109/TNS.2006.869826
+    Belloni, F. Gunsing, C. Weiß, E. Chiaveri, M. Calviani, V. Vla-        40. J. Allison, K. Amako, J. Apostolakis, P. Arce, M. Asai, T. Aso, E.
+    choudis, the n_TOF Collaboration, Performance of the neutron               Bagli, A. Bagulya, S. Banerjee, G. Barrand, Recent developments
+    time-of-flight facility n_TOF at CERN. Eur. Phys. J. A 49, 1–15            in GEANT4. Nucl. Instrum. Methods Phys. Res. Sect. A Accel.
+    (2013). https://doi.org/10.1140/epja/i2013-13027-6                         Spectrom. Detect. Assoc. Equip. 835, 186–225 (2016). https://doi.
+27. C. Weiß, E. Chiaveri, S. Girod, V. Vlachoudis, the n_TOF Collab-           org/10.1016/j.nima.2016.06.125
+    oration, The new vertical neutron beam line at the CERN n_TOF          41. N. Akchurin, H. Kim, A study on ion initiated photomultiplier
+    facility design and outlook on the performance. Nucl. Instrum.             afterpulses. Nucl. Instrum. Methods Phys. Res. Sect. A 574(1),
+    Methods Phys. Res. Sect. A Accel. Spectrom. Detect. Assoc. Equip.          121–126 (2007). https://doi.org/10.1016/j.nima.2007.01.093
+    799, 90–98 (2015). https://doi.org/10.1016/j.nima.2015.07.027          42. G. Lorusso, N. Colonna, S. Marrone, G. Tagliente, M. Heil, D.
+28. M. Ferrari, D. Senajova, O. Aberle, Y. Aguiar, D. Baillard, M.             Cano-Ott, M. Mosconi, C. Moreau, A. Mengoni, the n_TOF Col-
+    Barbagallo, A.-P. Bernardes, L. Buonocore, M. Cecchetto, V. Clerc,         laboration, Time-energy relation of the n_TOF neutron beam:
+    Design development and implementation of an irradiation sta-               energy standards revisited. Nucl. Instrum. Methods Phys. Res.
+    tion at the neutron time-of-flight facility at CERN. Phys. Rev.            Sect. A 532(3), 622–630 (2004). https://doi.org/10.1016/j.nima.
+    Accel. Beams 25(10), 103001 (2022). https://doi.org/10.1103/               2004.04.247
+    PhysRevAccelBeams.25.103001                                            43. S. Lo Meo, M. Cortés-Giraldo, C. Massimi, J. Lerendegui-Marco,
+                                                                               M. Barbagallo, N. Colonna, C. Guerrero, D. Mancusi, F. Mingrone,
+
+
+123
+Eur. Phys. J. A        (2026) 62:5                                                                               Page 19 of 19      5
+
+
+    J. Quesada, the n_TOF Collaboration, GEANT4 simulations of the          51. R. Capote, M. Herman, P. Obložinskỳ, P. Young, S. Goriely, T.
+    n_TOF spallation source and their benchmarking. Eur. Phys. J. A             Belgya, A. Ignatyuk, A.J. Koning, S. Hilaire, V.A. Plujko, RIPL-
+    51, 1–10 (2015) https://doi.org/10.1140/epja/i2015-15160-6                  reference input parameter library for calculation of nuclear reac-
+44. N.M. Larson, Updated user’s guide for SAMMY: multilevel R-                  tions and nuclear data evaluations. Nucl. Data Sheets 110(12),
+    matrix fits to neutron data using Bayes’ equations. Technical report,       3107–3214 (2009). https://doi.org/10.1016/j.nds.2009.10.004
+    Oak Ridge National Lab.(ORNL), Oak Ridge, TN (United States)            52. E. Mendoza, V. Alcayne, D. Cano-Ott, E. González-Romero, T.
+    (2008). https://doi.org/10.2172/941054                                      Martínez, A.P. Rada, A. Sánchez-Caballero, J. Balibrea-Correa, C.
+45. P. Žugec, N. Colonna, D. Bosnar, S. Altstadt, J. Andrzejewski,              Domingo-Pardo, J. Lerendegui-Marco, Neutron capture measure-
+    L. Audouin, M. Barbagallo, V. Bécares, F. Bečvář, F. Belloni,             ments with high efficiency detectors and the pulse height weighting
+    GEANT4 simulation of the neutron background of the C6 D6 set-up             technique. Nucl. Instrum. Methods Phys. Res. Sect. A Accel. Spec-
+    for capture studies at n_TOF. Nucl. Instrum. Methods Phys. Res.             trom. Detect. Assoc. Equip. 1047, 167894 (2023). https://doi.org/
+    Sect. A Accel. Spectrom. Detect. Assoc. Equip. 760, 57–67 (2014).           10.1016/j.nima.2022.167894
+    https://doi.org/10.1016/j.nima.2014.05.048                              53. P. Pérez-Maroto, Measurement of 50 Cr and 53 Cr neutron capture
+46. U. Abbondanno, G. Aerts, H. Alvarez, S. Andriamonje, A.                     cross sections for nuclear technology at CERN N_TOF and HiS-
+    Angelopoulos, P. Assimakopoulos, C. Bacri, G. Badurek, P. Bau-              PANoS. https://cds.cern.ch/record/2920339
+    mann, F. Bečvář, New experimental validation of the pulse height      54. J. Lerendegui-Marco, C. Guerrero, E. Mendoza, J.M. Quesada, K.
+    weighting technique for capture cross-section measurements. Nucl.           Eberhardt, Radiative neutron capture on 242 Pu in the resonance
+    Instrum. Methods Phys. Res. Sect. A 521(2–3), 454–467 (2004).               region at the CERN n_TOF-EAR1 facility. Phys. Rev. C 97(2),
+    https://doi.org/10.1016/j.nima.2003.09.066                                  024605 (2018). https://doi.org/10.1103/PhysRevC.97.024605
+47. J.L. Tain, F. Gunsing, D. Cano-Ott, N. Colonna, C. Domingo, E.          55. C. Reich, M. Moore, Multilevel formula for the fission process.
+    Gonzalez, M. Heil, F. Käppeler, S. Makrone, P. Mastinu, Accuracy            Phys. Rev. 111(3), 929 (1958). https://doi.org/10.1103/PhysRev.
+    of the pulse height weighting technique for capture cross section           111.929
+    measurements. J. Nucl. Sci. Technol. 39(sup2), 689–692 (2002).          56. A. Koning, R. Forrest, M. Kellett, R. Mills, H. Henriksson, Y.
+    https://doi.org/10.1080/00223131.2002.10875193                              Rugama, O. Bersillon, O. Bouland, A. Courcelle, M. Duijvestijn,
+48. J. Lerendegui-Marco, C. Guerrero, M. Cortés-Giraldo, J. Que-                et al., The JEFF-3.1 nuclear data library—JEFF Report 21. Tech-
+    sada, Geant4 simulations for the analysis of (n,γ ) measurements            nical report, Organisation for Economic Co-operation and Devel-
+    at n_TOF, in Basic Concepts in Nuclear Physics: Theory, Exper-              opment (2006)
+    iments and Applications: 2015 La Rábida International Scientific
+    Meeting on Nuclear Physics (Springer, 2016), pp. 209–210. https://
+    doi.org/10.1007/978-3-319-21191-6_17
+49. E. Mendoza, D. Cano-Ott, D. Jordan, J. Tain, A. Algora, NuDEX: a
+    new nuclear γ -ray cascades generator. EPJ Web Conf. 239, 17006
+    (2020). https://doi.org/10.1051/epjconf/202023917006
+50. NNDC, The ENDSF Database. https://www.nndc.bnl.gov/ensdf/
+
+
+
+
+                                                                                                                                        123
+
