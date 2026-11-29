@@ -1,0 +1,14 @@
+Fig. fig1_level_statistics: s-wave level statistics of 50Cr and 53Cr: cumulative counts (top) and ranked S0 contributions (bottom) from ENDF/B-VIII.1, with n_TOF levels and RIPL-3. VIII.1 s-wave counts use E <= 800/600 keV (N = 64/92); the brief's RRR-end counts are 62/91.
+
+Fig. fig2_kernel_ratios: Library-to-n_TOF radiative-kernel ratios per resonance; dashed lines are unweighted medians; INDEN (VIII.1) runs high for 53Cr. Open circles mark the six inconsistent-K rows (paper and EXFOR agree).
+
+Fig. fig3_talys_vs_exfor: TALYS 2.26, library and TENDL-2025 curves against Wang-screened EXFOR data: 50Cr(n,2n) is overpredicted by x1.41 (mean of ratios; list ratio-of-means x1.38), 53Cr(n,p) is unbiased (ld4 str8 x0.96; list x0.91). ld3 str5 (n,p): +0.4 mb / x0.90.
+
+Fig. fig4_ngamma_above_0p1mev: (n,gamma) cross sections from 0.1 to 30 MeV: TALYS 2.26 before and after PSF constraint, evaluated libraries, TENDL-2025 and Xia (2002) data. Below 1 MeV: log-bin averages, 10 per decade. Shaded band: n_TOF region (below 0.1 MeV, constrained TALYS above). VIII.0 and CENDL-3.2 end at 20 MeV. TENDL-2025 coincides with VIII.1 below ~1 MeV. At the 1 MeV bin/raw junction the last bin average sits above the first raw point (50Cr: VIII.0 4.05 vs 2.93, VIII.1 4.64 vs 3.54, CENDL-3.2 7.50 vs 5.48 mb; 53Cr within 0.03 dex) - a step of the binning convention on the steeply falling curve, not a data feature. The 0.05 MeV Xia point (open marker) has no TALYS below 0.1 MeV. (a) sg 0.35, (b) ft 0.5. CENDL-3.2 falls ~2 decades between 10 and 20 MeV with no 10-15 MeV bump (checked against raw MT102 - real). Constrained TALYS undershoots Xia at 0.145, 0.27 and 1.052 MeV; the mean hides an energy trend - no validation claim above ~1 MeV (data stop at 1.052 MeV). (b) no usable EXFOR (n,gamma) above 100 keV.
+
+Fig. fig5_psf_shape: TALYS/n_TOF binned-average capture in 10-keV bins: PSF constraint improves 10-100 keV but cannot fix 0-10 keV and degrades MACS30.
+
+Fig. fig6_macs30: MACS30 at kT = 30 keV for 50Cr and 53Cr; NJOY values run ~1-2% above the parent paper's Table 5. Filled lollipops: unconstrained TALYS; open: PSF-constrained.
+
+Fig. fig7_sigtot: TALYS total cross sections are validated above 2 MeV (natCr) but overpredict 53Cr below ~200 keV. Foster 1971 starts at 2.26 MeV, outside panel (b).
+
