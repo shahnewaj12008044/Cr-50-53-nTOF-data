@@ -1,37 +1,53 @@
-# Chromium-50/53 Neutron Cross-Section Paper — Data Package
+# Chromium-50/53 neutron data — re-analysis of the n_TOF measurement
 
-**Project:** Follow-up paper to Pérez-Maroto et al. 2026, *EPJ A* 62:5 —
-"New measurement of 50Cr and 53Cr (n,γ) cross sections at n_TOF: a call
-for chromium nuclear data revision" (doi:10.1140/epja/s10050-025-01767-3).
+Data package for the paper "Neutron capture on 50Cr and 53Cr from the n_TOF
+resonance parameters: library comparison, average parameters,
+statistical-model limits and a test evaluation", a re-analysis of the
+n_TOF 50,53Cr(n,γ) resonance measurement of Pérez-Maroto et al. 2026,
+*European Physical Journal A* 62:5
+(doi:10.1140/epja/s10050-025-01767-3).
 
-**Revised paper title:** "Average resonance parameters from the n_TOF
-50,53Cr(n,γ) measurement and their propagation into statistical-model
-cross sections above the resonance region"
+Prepared for Md Shahnewaj Al Hasan, Department of Physics,
+University of Chittagong, Bangladesh. Data collected November 2026;
+figure data added November–December 2026.
 
-**Target journal:** Annals of Nuclear Energy (Q1). **Goal:** support an
-EMJM NucPhys (Erasmus Mundus, Univ. of Sevilla) application.
+## What this package is
 
-**Collected by:** Finix (AI assistant) for Md Shahnewaj Al Hasan,
-Dept. of Physics, University of Chittagong, Bangladesh. **Date:** 25 Nov 2026.
+The digitised n_TOF resonance tables (Tables 7 and 8 of the parent
+paper) cross-checked against EXFOR, resonance lists from six evaluated
+libraries, EXFOR fast-region data, RIPL-3 reference values, provenance
+notes, the scripts that built the tables, NJOY reconstructions and
+MACS30 values, and the files behind the paper's figures (TALYS runs,
+kernel and binned-capture tables).
 
-**What this package is:** ALL data collected so far, following Claude's
-data-collection guidelines (see `05_provenance_and_guides/
-claude-data-guidelines.md`). Steps 1–4 of the collection are DONE.
-TALYS runs are NOT in this package yet — they are the next step
-(see "What is next" below).
+The paper re-analyses the n_TOF resonance parameters, compares them
+with the evaluated libraries, tests TALYS statistical-model calculations
+against the data, and builds a test evaluation from the resonance
+parameters. Its re-analysis finds six radiative-kernel entries in the
+published tables that are inconsistent with the tabulated resonance
+widths; the corrected values are given in the paper. (The test
+evaluation files themselves are not in this repository yet; they will
+be added before publication.)
 
----
+## Licence
+
+Code and scripts: MIT License (see `LICENSE`).
+Data files: Creative Commons Attribution 4.0 International (CC BY 4.0)
+(see `LICENSE-DATA-CC-BY-4.0.txt`).
 
 ## Folder map
 
 | Folder | Contents |
 |---|---|
-| `01_ntof_tables/` | The n_TOF resonance tables digitised from the parent paper (Tables 7 and 8), plus its extracted text (paper.txt) |
+| `01_ntof_tables/` | The n_TOF resonance tables digitised from the parent paper (Tables 7 and 8), the EXFOR cross-check table, plus the extracted text of the parent paper (`paper.txt`) |
 | `02_evaluated_libraries/` | Resonance lists (MF2/MT151) for 50Cr and 53Cr from 6 evaluated libraries |
 | `03_exfor/` | EXFOR fast-region (>100 keV) experimental data for 50Cr and 53Cr, plus the inventory table |
 | `04_ripl3/` | RIPL-3 reference average resonance parameters (D0, S0, S1, <Γγ>) for 50Cr, 53Cr and neighbours |
-| `05_provenance_and_guides/` | Provenance notes for every step (source, version, retrieval date, method, caveats) + the Claude guidelines and chat notes |
+| `05_provenance_and_guides/` | Provenance notes for every step (source, version, retrieval date, method, caveats) and the EXFOR selection rules |
 | `06_scripts/` | The Python scripts used to build the CSVs — reuse or adapt them |
+| `07_njoy_results/` | NJOY library MACS30 values and reconstructed cross-section curves |
+| `08_figure_data/` | Files behind the paper's figures: kernel tables, binned capture, TALYS runs, total cross sections |
+| `09_figures/` | Figure captions and the figure-plotting script |
 
 ---
 
@@ -39,6 +55,10 @@ TALYS runs are NOT in this package yet — they are the next step
 
 - `table7_50Cr_resonances.csv` — 33 resonances of 50Cr (1–100 keV)
 - `table8_53Cr_resonances.csv` — 51 resonances of 53Cr (1–100 keV)
+- `exfor23680_resonances.csv` — the same 84 resonances as stored in
+  EXFOR entry 23680 (subentries 23680006/23680007), parsed from the
+  entry text. Digitisation verified: 0 errors in 84 rows on energy,
+  dE, J, l, Γγ value, Γn value, and the fitted-vs-adopted flag.
 - `paper.txt` — plain-text extraction of the parent paper (the PDF itself is open access at doi:10.1140/epja/s10050-025-01767-3 and is not stored in this repo)
 
 **CSV columns:** E_keV, E_unc_keV, J, l, Gamma_g_eV, Gamma_g_unc_eV,
@@ -194,14 +214,8 @@ KADoNiS v0.3 (real database, exp-astro.de/kadonis) 49±13 / 58±10 mb.
   snapshot-age caveat, live-EXFOR verification and corrections.
 - `step4-provenance.md` — MACS references, MF2-derived averages,
   RIPL-3 values, neighbour table, Step-2 comparison table.
-- `claude-data-guidelines.md` — Claude's data-collection guidelines
-  (the 7 items, the Q1-defensibility rules, order of work).
-- `claude-chat-notes.md` — notes from the full Claude chat (Sep–Nov
-  2026): 8-step roadmap, 5 figures, software stack, NURER_44 warnings,
-  neighbour rules (52Cr is NOT a neighbour — N=28 magic; neighbours =
-  prior, n_TOF = likelihood), Guerrero contact (cguerrero4@us.es —
-  email once Step-2 numbers are ready).
-- `exfor-selection-rules.md` — EXFOR inclusion/exclusion rules.
+- `exfor-selection-rules.md` — EXFOR inclusion/exclusion rules,
+  decided before the inventory results were examined.
 
 ---
 
@@ -215,45 +229,77 @@ KADoNiS v0.3 (real database, exp-astro.de/kadonis) 49±13 / 58±10 mb.
   EXFORTABLES files.
 - `verify_ripl3.py` — parses `resonances0/1.dat` and recomputes the
   MF2-derived D0/S0/<Γγ> for cross-checking.
+- `diff_exfor23680.py` — parses EXFOR entry 23680 and compares it
+  with the digitised Tables 7/8.
 
 ---
 
-## What is next (for the person writing the scripts)
+## 07 — NJOY results
 
-From Claude's 8-step roadmap (see `claude-chat-notes.md`):
+NJOY2016 reconstructions (RECONR, 0 K) and MACS30 values for the six
+libraries — see `07_njoy_results/README.md` for the full notes.
 
-1. **Step 1–2 (DONE, in this package):** extract the four average
-   parameters and compare with RIPL-3/Mughabghab.
-2. **Step 3 — TALYS sweep:** 50Cr and 53Cr, 100 keV–60 MeV,
-   ldmodel 1–6 × strength 1–9 = 54 runs per isotope. Each run is a
-   ~10 s command writing two-column (energy, cross section) files:
-   (n,γ) → `xs000000.tot`, (n,p) → `xs010000.tot`, (n,2n) → `xs200000.tot`.
-   One loop script; harvest into one CSV (ldmodel, strength, energy, xs).
-3. **Step 4 — Constrain:** keep only runs whose TALYS <Γγ> at the neutron
-   separation energy matches the Step-1 value and whose D0 matches.
-   Tune `gnorm` explicitly.
-4. **Step 5 — Validate:** constrained TALYS vs the EXFOR data in `03_exfor/`
-   (usable channels only — see the table above). Does constrained TALYS
-   beat default TALYS? That is the central result.
-5. **Step 6 — MACS check:** TALYS with `astro y`; compare MACS30 with
-   n_TOF 35.0(24)/30.9(22) mb and CNA activation 37.1(20) mb.
-6. **Step 7 — ML (optional):** surrogate on the Step-3 sweep, inverted
-   for the best parameter posterior. Cut if short on time — Steps 1–6
-   are a complete paper without it.
-7. **Step 8 — Write, submit to Annals of Nuclear Energy, arXiv same day.**
+- `library_macs.csv` — MACS30 (mb) for the 6 libraries x 2 isotopes,
+  at 0 K and 300 K. n_TOF reference: 50Cr 35.0(24) mb, 53Cr 30.9(22) mb.
+- `curves/` — 54 CSVs, one per library x isotope x channel
+  (MT1 total, MT102 (n,γ), MT103 (n,p), MT107 (n,α), MT16 (n,2n)).
+- `tendl_curves/` — 10 CSVs, TENDL-2025, same columns, plus MT4 (n,inl).
 
-**Explicitly out of scope:** point-wise comparison in the resonance
-region; natural chromium; 52Cr/54Cr as subjects; transfer learning;
-an ENDF-6 evaluation file; criticality benchmarks; any 14-MeV fusion
-claim not computed. **Never compare point-wise against evaluations in
-the resonance region** — use kernels, resonance integrals, MACS, or
+Headline: CENDL-3.2 is closest to n_TOF on both isotopes; INDEN /
+ENDF/B-VIII.1 is furthest (53Cr 1.71x). NJOY values run ~1.2–2.2% high
+vs the parent paper's Tables 5/6 uniformly (integration-definition
+difference). The NJOY PENDF work files (306 MB) are NOT included here.
+
+---
+
+## 08 — Figure data
+
+Files behind the paper's figures — see `08_figure_data/README.md`.
+
+- `kernel/` — radiative-kernel tables per library and
+  `kernel_comparison.csv` (medians, match counts).
+- `binned_capture.csv` — n_TOF binned-average (n,γ), 10-keV bins.
+- `wang_screen_50Cr_n2n_ld2str5.csv` — Wang-screened 50Cr (n,2n)
+  EXFOR points with TALYS values.
+- `talys/sweep/` — TALYS sweep outputs (100 keV–60 MeV grid).
+- `talys/constr/` — photon-strength-constrained primaries, full grid
+  0.1–60 MeV.
+- `talys/scan/` — gamma-width adjustment scans on the 1–101 keV grid.
+- `talys/lowE-constr/` and `talys/lowE-constr-dense/` — constrained
+  (n,γ) on the 1–101 keV grid, run on local TALYS 2.26.
+- `talys/sigtot/` — TALYS total cross sections.
+- `exfor_sigtot/` — EXFOR total cross-section files.
+
+TALYS version: 2.26 (talys.out banner). The "TALYS-2.24" string inside
+.tot headers is a data-source tag, not the code version.
+
+---
+
+## 09 — Figures
+
+- `captions_v3.txt` — captions for the paper's figures.
+- `plot_figures_v3.py` — the script that draws the figures from the
+  files in `08_figure_data/`.
+
+---
+
+## Status
+
+Done: steps 1–4 of the data collection (tables, libraries, EXFOR
+inventory, RIPL-3), the TALYS sweep and constrained runs, the NJOY
+reconstructions and MACS30 values, and the figure data.
+
+Still to be added before publication: the test evaluation files built
+from the corrected resonance parameters, and the 54-combination
+low-energy TALYS sweep data (1–101 keV grid) behind the paper's
+model-dependence check.
+
+**Explicitly out of scope for this package:** point-wise comparison in
+the resonance region; natural chromium; 52Cr/54Cr as subjects;
+transfer learning; criticality benchmarks; any 14-MeV fusion claim
+not computed. **Never compare point-wise against evaluations in the
+resonance region** — use kernels, resonance integrals, MACS, or
 group-averaged cross sections.
-
-**Still missing / open:** a new target date (October 2026 target passed);
-Mughabghab Atlas values (book, via institution); evaluated fast-region
-curves to overplot (TENDL, JEFF-4.0, ENDF/B-VIII.1, JENDL-5, CENDL-3.2;
-Nobre et al. arXiv:2102.11794); the 2026 CPC paper evaluating all Cr
-isotopes from 571 EXFOR datasets (check it).
 
 ---
 
@@ -266,3 +312,4 @@ isotopes from 571 EXFOR datasets (check it).
   2023-08-08. Live check: www-nds.iaea.org/exfor, database v2026-11-24.
 - RIPL-3: www-nds.iaea.org/RIPL-3, RESONANCES segment, files dated 2009.
 - MACS/KADoNiS: exp-astro.de/kadonis (v0.3), retrieved 2026-11-25.
+- Figure data: TALYS runs and NJOY outputs, November–December 2026.
